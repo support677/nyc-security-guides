@@ -278,3 +278,6 @@
 2026-11-28 | https://support677.github.io/nyc-security-guides/intercom-repair-bronx/ | QUEUED
 2026-11-28 | https://support677.github.io/nyc-security-guides/access-control-installation-bronx/ | QUEUED
 2026-11-28 | https://support677.github.io/nyc-security-guides/security-camera-repair-bronx/ | QUEUED
+2026-11-28 | https://support677.github.io/nyc-security-guides/comelit-intercom-nyc/ | QUEUED
+2026-11-28 | https://support677.github.io/nyc-security-guides/alarm-installation-bronx/ | QUEUED
+2026-11-28 | https://support677.github.io/nyc-security-guides/commercial-security-camera-installation-bronx/ | QUEUED

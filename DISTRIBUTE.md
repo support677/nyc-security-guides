@@ -277,3 +277,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-11-28 | Intercom Repair Bronx | https://support677.github.io/nyc-security-guides/intercom-repair-bronx/ | https://www.abstractenterprisessecuritysystems.com/intercom-repair-bronx
 2026-11-28 | Access Control Installation Bronx | https://support677.github.io/nyc-security-guides/access-control-installation-bronx/ | https://www.abstractenterprisessecuritysystems.com/access-control-installation-bronx
 2026-11-28 | Security Camera Repair Bronx | https://support677.github.io/nyc-security-guides/security-camera-repair-bronx/ | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-bronx
+2026-11-28 | Comelit Intercom NYC | https://support677.github.io/nyc-security-guides/comelit-intercom-nyc/ | https://www.abstractenterprisessecuritysystems.com/comelit-intercom-nyc
+2026-11-28 | Alarm Installation Bronx | https://support677.github.io/nyc-security-guides/alarm-installation-bronx/ | https://www.abstractenterprisessecuritysystems.com/alarm-installation-bronx
+2026-11-28 | Commercial Security Camera Installation Bronx | https://support677.github.io/nyc-security-guides/commercial-security-camera-installation-bronx/ | https://www.abstractenterprisessecuritysystems.com/commercial-security-camera-installation-bronx
