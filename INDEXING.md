@@ -287,3 +287,6 @@
 2026-11-29 | https://support677.github.io/nyc-security-guides/cat6-installation-bronx/ | QUEUED
 2026-11-29 | https://support677.github.io/nyc-security-guides/structured-cabling-installation-bronx/ | QUEUED
 2026-11-29 | https://support677.github.io/nyc-security-guides/apartment-building-security-camera-installation-bronx/ | QUEUED
+2026-11-29 | https://support677.github.io/nyc-security-guides/apartment-building-security-systems-brooklyn/ | QUEUED
+2026-11-29 | https://support677.github.io/nyc-security-guides/av-sound-installation-bronx/ | QUEUED
+2026-11-29 | https://support677.github.io/nyc-security-guides/cat6-repair-bronx/ | QUEUED
