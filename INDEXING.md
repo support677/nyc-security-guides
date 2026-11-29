@@ -284,3 +284,6 @@
 2026-11-28 | https://support677.github.io/nyc-security-guides/doorbell-camera-installation-bronx/ | QUEUED
 2026-11-28 | https://support677.github.io/nyc-security-guides/residential-security-camera-installation-bronx/ | QUEUED
 2026-11-28 | https://support677.github.io/nyc-security-guides/tv-installation-bronx/ | QUEUED
+2026-11-29 | https://support677.github.io/nyc-security-guides/cat6-installation-bronx/ | QUEUED
+2026-11-29 | https://support677.github.io/nyc-security-guides/structured-cabling-installation-bronx/ | QUEUED
+2026-11-29 | https://support677.github.io/nyc-security-guides/apartment-building-security-camera-installation-bronx/ | QUEUED
