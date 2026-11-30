@@ -302,3 +302,6 @@
 2026-11-30 | https://support677.github.io/nyc-security-guides/aiphone-intercom-brooklyn/ | QUEUED
 2026-11-30 | https://support677.github.io/nyc-security-guides/low-voltage-installation-brooklyn/ | QUEUED
 2026-11-30 | https://support677.github.io/nyc-security-guides/luminys-camera-installation-brooklyn/ | QUEUED
+2026-11-30 | https://support677.github.io/nyc-security-guides/akuvox-intercom-nyc/ | QUEUED
+2026-11-30 | https://support677.github.io/nyc-security-guides/network-cable-repair-brooklyn/ | QUEUED
+2026-11-30 | https://support677.github.io/nyc-security-guides/network-installation-brooklyn/ | QUEUED

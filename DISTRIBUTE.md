@@ -301,3 +301,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-11-30 | Aiphone Intercom Brooklyn | https://support677.github.io/nyc-security-guides/aiphone-intercom-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-brooklyn
 2026-11-30 | Low Voltage Installation Brooklyn | https://support677.github.io/nyc-security-guides/low-voltage-installation-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-brooklyn
 2026-11-30 | Luminys Camera Installation Brooklyn | https://support677.github.io/nyc-security-guides/luminys-camera-installation-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/luminys-camera-installation-brooklyn
+2026-11-30 | Akuvox Intercom NYC | https://support677.github.io/nyc-security-guides/akuvox-intercom-nyc/ | https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-nyc
+2026-11-30 | Network Cable Repair Brooklyn | https://support677.github.io/nyc-security-guides/network-cable-repair-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-brooklyn
+2026-11-30 | Network Installation Brooklyn | https://support677.github.io/nyc-security-guides/network-installation-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/network-installation-brooklyn
