@@ -299,3 +299,6 @@
 2026-11-30 | https://support677.github.io/nyc-security-guides/condo-security-camera-installation-brooklyn/ | QUEUED
 2026-11-30 | https://support677.github.io/nyc-security-guides/condo-security-systems-queens/ | QUEUED
 2026-11-30 | https://support677.github.io/nyc-security-guides/construction-site-security-camera-installation-queens/ | QUEUED
+2026-11-30 | https://support677.github.io/nyc-security-guides/aiphone-intercom-brooklyn/ | QUEUED
+2026-11-30 | https://support677.github.io/nyc-security-guides/low-voltage-installation-brooklyn/ | QUEUED
+2026-11-30 | https://support677.github.io/nyc-security-guides/luminys-camera-installation-brooklyn/ | QUEUED
