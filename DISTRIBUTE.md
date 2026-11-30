@@ -292,3 +292,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-11-29 | Aiphone Intercom NYC | https://support677.github.io/nyc-security-guides/aiphone-intercom-nyc/ | https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-nyc
 2026-11-29 | CCTV Installation Bronx | https://support677.github.io/nyc-security-guides/cctv-installation-bronx/ | https://www.abstractenterprisessecuritysystems.com/cctv-installation-bronx
 2026-11-29 | Co-op Security Camera Installation Brooklyn | https://support677.github.io/nyc-security-guides/co-op-security-camera-installation-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/co-op-security-camera-installation-brooklyn
+2026-11-29 | Co-op Security Systems Queens | https://support677.github.io/nyc-security-guides/co-op-security-systems-queens/ | https://www.abstractenterprisessecuritysystems.com/co-op-security-systems-queens
+2026-11-29 | Comelit Intercom Brooklyn | https://support677.github.io/nyc-security-guides/comelit-intercom-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/comelit-intercom-brooklyn
+2026-11-29 | Commercial Security Systems Bronx | https://support677.github.io/nyc-security-guides/commercial-security-systems-bronx/ | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-bronx

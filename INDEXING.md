@@ -293,3 +293,6 @@
 2026-11-29 | https://support677.github.io/nyc-security-guides/aiphone-intercom-nyc/ | QUEUED
 2026-11-29 | https://support677.github.io/nyc-security-guides/cctv-installation-bronx/ | QUEUED
 2026-11-29 | https://support677.github.io/nyc-security-guides/co-op-security-camera-installation-brooklyn/ | QUEUED
+2026-11-29 | https://support677.github.io/nyc-security-guides/co-op-security-systems-queens/ | QUEUED
+2026-11-29 | https://support677.github.io/nyc-security-guides/comelit-intercom-brooklyn/ | QUEUED
+2026-11-29 | https://support677.github.io/nyc-security-guides/commercial-security-systems-bronx/ | QUEUED
