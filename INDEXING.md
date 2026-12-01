@@ -305,3 +305,6 @@
 2026-11-30 | https://support677.github.io/nyc-security-guides/akuvox-intercom-nyc/ | QUEUED
 2026-11-30 | https://support677.github.io/nyc-security-guides/network-cable-repair-brooklyn/ | QUEUED
 2026-11-30 | https://support677.github.io/nyc-security-guides/network-installation-brooklyn/ | QUEUED
+2026-11-30 | https://support677.github.io/nyc-security-guides/nvr-installation-brooklyn/ | QUEUED
+2026-11-30 | https://support677.github.io/nyc-security-guides/parking-lot-camera-installation-brooklyn/ | QUEUED
+2026-11-30 | https://support677.github.io/nyc-security-guides/property-management-security-brooklyn/ | QUEUED

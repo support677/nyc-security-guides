@@ -304,3 +304,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-11-30 | Akuvox Intercom NYC | https://support677.github.io/nyc-security-guides/akuvox-intercom-nyc/ | https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-nyc
 2026-11-30 | Network Cable Repair Brooklyn | https://support677.github.io/nyc-security-guides/network-cable-repair-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-brooklyn
 2026-11-30 | Network Installation Brooklyn | https://support677.github.io/nyc-security-guides/network-installation-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/network-installation-brooklyn
+2026-11-30 | NVR Installation Brooklyn | https://support677.github.io/nyc-security-guides/nvr-installation-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/nvr-installation-brooklyn
+2026-11-30 | Parking Lot Camera Installation Brooklyn | https://support677.github.io/nyc-security-guides/parking-lot-camera-installation-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-brooklyn
+2026-11-30 | Property Management Security Brooklyn | https://support677.github.io/nyc-security-guides/property-management-security-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/property-management-security-brooklyn
