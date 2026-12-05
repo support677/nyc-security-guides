@@ -310,3 +310,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-12-05 | 2N Intercom NYC | https://support677.github.io/nyc-security-guides/2n-intercom-nyc/ | https://www.abstractenterprisessecuritysystems.com/2n-intercom-nyc
 2026-12-05 | Avigilon Intercom NYC | https://support677.github.io/nyc-security-guides/avigilon-intercom-nyc/ | https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-nyc
 2026-12-05 | Comelit Intercom Long Island | https://support677.github.io/nyc-security-guides/comelit-intercom-long-island/ | https://www.abstractenterprisessecuritysystems.com/comelit-intercom-long-island
+2026-12-05 | Comelit Intercom Hudson Valley | https://support677.github.io/nyc-security-guides/comelit-intercom-hudson-valley/ | https://www.abstractenterprisessecuritysystems.com/comelit-intercom-hudson-valley
+2026-12-05 | DoorBird Intercom NYC | https://support677.github.io/nyc-security-guides/doorbird-intercom-nyc/ | https://www.abstractenterprisessecuritysystems.com/doorbird-intercom-nyc
+2026-12-05 | Security Camera Installation Suffolk County | https://support677.github.io/nyc-security-guides/security-camera-installation-suffolk-county/ | https://www.abstractenterprisessecuritysystems.com/security-camera-installation-suffolk-county
