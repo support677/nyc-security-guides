@@ -307,3 +307,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-11-30 | NVR Installation Brooklyn | https://support677.github.io/nyc-security-guides/nvr-installation-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/nvr-installation-brooklyn
 2026-11-30 | Parking Lot Camera Installation Brooklyn | https://support677.github.io/nyc-security-guides/parking-lot-camera-installation-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-brooklyn
 2026-11-30 | Property Management Security Brooklyn | https://support677.github.io/nyc-security-guides/property-management-security-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/property-management-security-brooklyn
+2026-12-05 | 2N Intercom NYC | https://support677.github.io/nyc-security-guides/2n-intercom-nyc/ | https://www.abstractenterprisessecuritysystems.com/2n-intercom-nyc
+2026-12-05 | Avigilon Intercom NYC | https://support677.github.io/nyc-security-guides/avigilon-intercom-nyc/ | https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-nyc
+2026-12-05 | Comelit Intercom Long Island | https://support677.github.io/nyc-security-guides/comelit-intercom-long-island/ | https://www.abstractenterprisessecuritysystems.com/comelit-intercom-long-island

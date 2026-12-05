@@ -308,3 +308,6 @@
 2026-11-30 | https://support677.github.io/nyc-security-guides/nvr-installation-brooklyn/ | QUEUED
 2026-11-30 | https://support677.github.io/nyc-security-guides/parking-lot-camera-installation-brooklyn/ | QUEUED
 2026-11-30 | https://support677.github.io/nyc-security-guides/property-management-security-brooklyn/ | QUEUED
+2026-12-05 | https://support677.github.io/nyc-security-guides/2n-intercom-nyc/ | QUEUED
+2026-12-05 | https://support677.github.io/nyc-security-guides/avigilon-intercom-nyc/ | QUEUED
+2026-12-05 | https://support677.github.io/nyc-security-guides/comelit-intercom-long-island/ | QUEUED
