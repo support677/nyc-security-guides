@@ -317,3 +317,6 @@
 2026-12-05 | https://support677.github.io/nyc-security-guides/aiphone-intercom-long-island/ | QUEUED
 2026-12-05 | https://support677.github.io/nyc-security-guides/avigilon-intercom-long-island/ | QUEUED
 2026-12-05 | https://support677.github.io/nyc-security-guides/aiphone-intercom-hudson-valley/ | QUEUED
+2026-12-05 | https://support677.github.io/nyc-security-guides/akuvox-intercom-long-island/ | QUEUED
+2026-12-05 | https://support677.github.io/nyc-security-guides/avigilon-intercom-hudson-valley/ | QUEUED
+2026-12-05 | https://support677.github.io/nyc-security-guides/akuvox-intercom-hudson-valley/ | QUEUED

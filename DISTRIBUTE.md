@@ -316,3 +316,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-12-05 | Aiphone Intercom Long Island | https://support677.github.io/nyc-security-guides/aiphone-intercom-long-island/ | https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-long-island
 2026-12-05 | Avigilon Intercom Long Island | https://support677.github.io/nyc-security-guides/avigilon-intercom-long-island/ | https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-long-island
 2026-12-05 | Aiphone Intercom Hudson Valley | https://support677.github.io/nyc-security-guides/aiphone-intercom-hudson-valley/ | https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-hudson-valley
+2026-12-05 | Akuvox Intercom Long Island | https://support677.github.io/nyc-security-guides/akuvox-intercom-long-island/ | https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-long-island
+2026-12-05 | Avigilon Intercom Hudson Valley | https://support677.github.io/nyc-security-guides/avigilon-intercom-hudson-valley/ | https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-hudson-valley
+2026-12-05 | Akuvox Intercom Hudson Valley | https://support677.github.io/nyc-security-guides/akuvox-intercom-hudson-valley/ | https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-hudson-valley
