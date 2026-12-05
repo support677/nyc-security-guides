@@ -314,3 +314,6 @@
 2026-12-05 | https://support677.github.io/nyc-security-guides/comelit-intercom-hudson-valley/ | QUEUED
 2026-12-05 | https://support677.github.io/nyc-security-guides/doorbird-intercom-nyc/ | QUEUED
 2026-12-05 | https://support677.github.io/nyc-security-guides/security-camera-installation-suffolk-county/ | QUEUED
+2026-12-05 | https://support677.github.io/nyc-security-guides/aiphone-intercom-long-island/ | QUEUED
+2026-12-05 | https://support677.github.io/nyc-security-guides/avigilon-intercom-long-island/ | QUEUED
+2026-12-05 | https://support677.github.io/nyc-security-guides/aiphone-intercom-hudson-valley/ | QUEUED
