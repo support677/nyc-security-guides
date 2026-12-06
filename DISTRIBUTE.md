@@ -319,3 +319,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-12-05 | Akuvox Intercom Long Island | https://support677.github.io/nyc-security-guides/akuvox-intercom-long-island/ | https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-long-island
 2026-12-05 | Avigilon Intercom Hudson Valley | https://support677.github.io/nyc-security-guides/avigilon-intercom-hudson-valley/ | https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-hudson-valley
 2026-12-05 | Akuvox Intercom Hudson Valley | https://support677.github.io/nyc-security-guides/akuvox-intercom-hudson-valley/ | https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-hudson-valley
+2026-12-05 | Intercom Repair Manhattan | https://support677.github.io/nyc-security-guides/intercom-repair-manhattan/ | https://www.abstractenterprisessecuritysystems.com/intercom-repair-manhattan
+2026-12-05 | Access Control Installation Manhattan | https://support677.github.io/nyc-security-guides/access-control-installation-manhattan/ | https://www.abstractenterprisessecuritysystems.com/access-control-installation-manhattan
+2026-12-05 | Security Camera Repair Manhattan | https://support677.github.io/nyc-security-guides/security-camera-repair-manhattan/ | https://www.abstractenterprisessecuritysystems.com/security-camera-repair-manhattan
