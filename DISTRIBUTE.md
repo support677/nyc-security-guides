@@ -328,3 +328,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-12-06 | Residential Security Camera Installation Manhattan | https://support677.github.io/nyc-security-guides/residential-security-camera-installation-manhattan/ | https://www.abstractenterprisessecuritysystems.com/residential-security-camera-installation-manhattan
 2026-12-06 | TV Installation Manhattan | https://support677.github.io/nyc-security-guides/tv-installation-manhattan/ | https://www.abstractenterprisessecuritysystems.com/tv-installation-manhattan
 2026-12-06 | Cat6 Installation Manhattan | https://support677.github.io/nyc-security-guides/cat6-installation-manhattan/ | https://www.abstractenterprisessecuritysystems.com/cat6-installation-manhattan
+2026-12-06 | Structured Cabling Installation Manhattan | https://support677.github.io/nyc-security-guides/structured-cabling-installation-manhattan/ | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-manhattan
+2026-12-06 | 2N Intercom Brooklyn | https://support677.github.io/nyc-security-guides/2n-intercom-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/2n-intercom-brooklyn
+2026-12-06 | Aiphone Intercom Queens | https://support677.github.io/nyc-security-guides/aiphone-intercom-queens/ | https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-queens
