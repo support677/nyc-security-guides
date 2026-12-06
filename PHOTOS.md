@@ -146,3 +146,9 @@ AV Sound Installation Queens
 2026-12-05 | access-control-installation-manhattan | https://www.abstractenterprisessecuritysystems.com/images/smart-lock-installation/smart-lock-installation-astoria-exit-button-wired-beside-reader.webp | AI placeholder — swap for real job photo
 2026-12-05 | security-camera-repair-manhattan | https://www.abstractenterprisessecuritysystems.com/images/camera-repair/tech-unpacking-replacement-camera.webp | AI placeholder — swap for real job photo
 2026-12-05 | security-camera-repair-manhattan | https://www.abstractenterprisessecuritysystems.com/images/camera-repair/repair-van-loading-parts.webp | AI placeholder — swap for real job photo
+2026-12-06 | alarm-installation-manhattan | https://www.abstractenterprisessecuritysystems.com/images/ai/staging/20261114-batch1-3.jpg | AI placeholder — swap for real job photo
+2026-12-06 | alarm-installation-manhattan | https://www.abstractenterprisessecuritysystems.com/images/alarm-installation/alarm-installation-brooklyn-heights-dome-camera-in-corner-above-small-white-wall-sensor.webp | AI placeholder — swap for real job photo
+2026-12-06 | commercial-security-camera-installation-manhattan | https://www.abstractenterprisessecuritysystems.com/images/ai/staging/20261114-batch3-8.jpg | AI placeholder — swap for real job photo
+2026-12-06 | commercial-security-camera-installation-manhattan | https://www.abstractenterprisessecuritysystems.com/images/alarm-installation/alarm-installation-bath-beach-ceiling-dome-cameras-over-shop-aisles.webp | AI placeholder — swap for real job photo
+2026-12-06 | doorbell-camera-installation-manhattan | https://www.abstractenterprisessecuritysystems.com/images/ai/staging/20261114-batch4-5.jpg | AI placeholder — swap for real job photo
+2026-12-06 | doorbell-camera-installation-manhattan | https://www.abstractenterprisessecuritysystems.com/images/ai/staging/20261114-batch1-7.jpg | AI placeholder — swap for real job photo
