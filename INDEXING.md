@@ -326,3 +326,6 @@
 2026-12-06 | https://support677.github.io/nyc-security-guides/alarm-installation-manhattan/ | QUEUED
 2026-12-06 | https://support677.github.io/nyc-security-guides/commercial-security-camera-installation-manhattan/ | QUEUED
 2026-12-06 | https://support677.github.io/nyc-security-guides/doorbell-camera-installation-manhattan/ | QUEUED
+2026-12-06 | https://support677.github.io/nyc-security-guides/residential-security-camera-installation-manhattan/ | QUEUED
+2026-12-06 | https://support677.github.io/nyc-security-guides/tv-installation-manhattan/ | QUEUED
+2026-12-06 | https://support677.github.io/nyc-security-guides/cat6-installation-manhattan/ | QUEUED
