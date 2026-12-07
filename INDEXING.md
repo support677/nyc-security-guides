@@ -338,3 +338,6 @@
 2026-12-07 | https://support677.github.io/nyc-security-guides/av-sound-installation-manhattan/ | QUEUED
 2026-12-07 | https://support677.github.io/nyc-security-guides/avigilon-intercom-brooklyn/ | QUEUED
 2026-12-07 | https://support677.github.io/nyc-security-guides/cat6-repair-manhattan/ | QUEUED
+2026-12-07 | https://support677.github.io/nyc-security-guides/doorbird-intercom-hudson-valley/ | QUEUED
+2026-12-07 | https://support677.github.io/nyc-security-guides/cctv-installation-manhattan/ | QUEUED
+2026-12-07 | https://support677.github.io/nyc-security-guides/co-op-security-camera-installation-queens/ | QUEUED

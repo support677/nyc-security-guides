@@ -337,3 +337,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-12-07 | AV Sound Installation Manhattan | https://support677.github.io/nyc-security-guides/av-sound-installation-manhattan/ | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-manhattan
 2026-12-07 | Avigilon Intercom Brooklyn | https://support677.github.io/nyc-security-guides/avigilon-intercom-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-brooklyn
 2026-12-07 | Cat6 Repair Manhattan | https://support677.github.io/nyc-security-guides/cat6-repair-manhattan/ | https://www.abstractenterprisessecuritysystems.com/cat6-repair-manhattan
+2026-12-07 | DoorBird Intercom Hudson Valley | https://support677.github.io/nyc-security-guides/doorbird-intercom-hudson-valley/ | https://www.abstractenterprisessecuritysystems.com/doorbird-intercom-hudson-valley
+2026-12-07 | CCTV Installation Manhattan | https://support677.github.io/nyc-security-guides/cctv-installation-manhattan/ | https://www.abstractenterprisessecuritysystems.com/cctv-installation-manhattan
+2026-12-07 | Co-op Security Camera Installation Queens | https://support677.github.io/nyc-security-guides/co-op-security-camera-installation-queens/ | https://www.abstractenterprisessecuritysystems.com/co-op-security-camera-installation-queens
