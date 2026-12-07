@@ -340,3 +340,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-12-07 | DoorBird Intercom Hudson Valley | https://support677.github.io/nyc-security-guides/doorbird-intercom-hudson-valley/ | https://www.abstractenterprisessecuritysystems.com/doorbird-intercom-hudson-valley
 2026-12-07 | CCTV Installation Manhattan | https://support677.github.io/nyc-security-guides/cctv-installation-manhattan/ | https://www.abstractenterprisessecuritysystems.com/cctv-installation-manhattan
 2026-12-07 | Co-op Security Camera Installation Queens | https://support677.github.io/nyc-security-guides/co-op-security-camera-installation-queens/ | https://www.abstractenterprisessecuritysystems.com/co-op-security-camera-installation-queens
+2026-12-07 | 2N Intercom Long Island | https://support677.github.io/nyc-security-guides/2n-intercom-long-island/ | https://www.abstractenterprisessecuritysystems.com/2n-intercom-long-island
+2026-12-07 | DoorBird Intercom Long Island | https://support677.github.io/nyc-security-guides/doorbird-intercom-long-island/ | https://www.abstractenterprisessecuritysystems.com/doorbird-intercom-long-island
+2026-12-07 | 2N Intercom Hudson Valley | https://support677.github.io/nyc-security-guides/2n-intercom-hudson-valley/ | https://www.abstractenterprisessecuritysystems.com/2n-intercom-hudson-valley

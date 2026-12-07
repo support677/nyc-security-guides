@@ -341,3 +341,6 @@
 2026-12-07 | https://support677.github.io/nyc-security-guides/doorbird-intercom-hudson-valley/ | QUEUED
 2026-12-07 | https://support677.github.io/nyc-security-guides/cctv-installation-manhattan/ | QUEUED
 2026-12-07 | https://support677.github.io/nyc-security-guides/co-op-security-camera-installation-queens/ | QUEUED
+2026-12-07 | https://support677.github.io/nyc-security-guides/2n-intercom-long-island/ | QUEUED
+2026-12-07 | https://support677.github.io/nyc-security-guides/doorbird-intercom-long-island/ | QUEUED
+2026-12-07 | https://support677.github.io/nyc-security-guides/2n-intercom-hudson-valley/ | QUEUED
