@@ -344,3 +344,6 @@
 2026-12-07 | https://support677.github.io/nyc-security-guides/2n-intercom-long-island/ | QUEUED
 2026-12-07 | https://support677.github.io/nyc-security-guides/doorbird-intercom-long-island/ | QUEUED
 2026-12-07 | https://support677.github.io/nyc-security-guides/2n-intercom-hudson-valley/ | QUEUED
+2026-12-07 | https://support677.github.io/nyc-security-guides/co-op-security-systems-bronx/ | QUEUED
+2026-12-07 | https://support677.github.io/nyc-security-guides/comelit-intercom-queens/ | QUEUED
+2026-12-07 | https://support677.github.io/nyc-security-guides/commercial-security-systems-manhattan/ | QUEUED

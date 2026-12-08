@@ -343,3 +343,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-12-07 | 2N Intercom Long Island | https://support677.github.io/nyc-security-guides/2n-intercom-long-island/ | https://www.abstractenterprisessecuritysystems.com/2n-intercom-long-island
 2026-12-07 | DoorBird Intercom Long Island | https://support677.github.io/nyc-security-guides/doorbird-intercom-long-island/ | https://www.abstractenterprisessecuritysystems.com/doorbird-intercom-long-island
 2026-12-07 | 2N Intercom Hudson Valley | https://support677.github.io/nyc-security-guides/2n-intercom-hudson-valley/ | https://www.abstractenterprisessecuritysystems.com/2n-intercom-hudson-valley
+2026-12-07 | Co-op Security Systems Bronx | https://support677.github.io/nyc-security-guides/co-op-security-systems-bronx/ | https://www.abstractenterprisessecuritysystems.com/co-op-security-systems-bronx
+2026-12-07 | Comelit Intercom Queens | https://support677.github.io/nyc-security-guides/comelit-intercom-queens/ | https://www.abstractenterprisessecuritysystems.com/comelit-intercom-queens
+2026-12-07 | Commercial Security Systems Manhattan | https://support677.github.io/nyc-security-guides/commercial-security-systems-manhattan/ | https://www.abstractenterprisessecuritysystems.com/commercial-security-systems-manhattan
