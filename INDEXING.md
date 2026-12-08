@@ -347,3 +347,6 @@
 2026-12-07 | https://support677.github.io/nyc-security-guides/co-op-security-systems-bronx/ | QUEUED
 2026-12-07 | https://support677.github.io/nyc-security-guides/comelit-intercom-queens/ | QUEUED
 2026-12-07 | https://support677.github.io/nyc-security-guides/commercial-security-systems-manhattan/ | QUEUED
+2026-12-08 | https://support677.github.io/nyc-security-guides/condo-security-camera-installation-queens/ | QUEUED
+2026-12-08 | https://support677.github.io/nyc-security-guides/condo-security-systems-bronx/ | QUEUED
+2026-12-08 | https://support677.github.io/nyc-security-guides/construction-site-security-camera-installation-bronx/ | QUEUED
