@@ -352,3 +352,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-12-08 | Dahua Camera Installation Queens | https://support677.github.io/nyc-security-guides/dahua-camera-installation-queens/ | https://www.abstractenterprisessecuritysystems.com/dahua-camera-installation-queens
 2026-12-08 | DMSS App Support Repair Queens | https://support677.github.io/nyc-security-guides/dmss-app-support-repair-queens/ | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-queens
 2026-12-08 | DoorBird Intercom Brooklyn | https://support677.github.io/nyc-security-guides/doorbird-intercom-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/doorbird-intercom-brooklyn
+2026-12-08 | DVR Upgrade Queens | https://support677.github.io/nyc-security-guides/dvr-upgrade-queens/ | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-queens
+2026-12-08 | Elevator Access Control Installation Queens | https://support677.github.io/nyc-security-guides/elevator-access-control-installation-queens/ | https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-queens
+2026-12-08 | Fiber Optic Installation Queens | https://support677.github.io/nyc-security-guides/fiber-optic-installation-queens/ | https://www.abstractenterprisessecuritysystems.com/fiber-optic-installation-queens
