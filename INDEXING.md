@@ -356,3 +356,6 @@
 2026-12-08 | https://support677.github.io/nyc-security-guides/dvr-upgrade-queens/ | QUEUED
 2026-12-08 | https://support677.github.io/nyc-security-guides/elevator-access-control-installation-queens/ | QUEUED
 2026-12-08 | https://support677.github.io/nyc-security-guides/fiber-optic-installation-queens/ | QUEUED
+2026-12-08 | https://support677.github.io/nyc-security-guides/floodlight-camera-installation-queens/ | QUEUED
+2026-12-08 | https://support677.github.io/nyc-security-guides/guarding-vision-app-support-repair-queens/ | QUEUED
+2026-12-08 | https://support677.github.io/nyc-security-guides/hik-connect-app-support-repair-queens/ | QUEUED
