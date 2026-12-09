@@ -361,3 +361,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-12-09 | Home Automation Putnam County | https://support677.github.io/nyc-security-guides/home-automation-putnam-county/ | https://www.abstractenterprisessecuritysystems.com/home-automation-putnam-county
 2026-12-09 | Home Automation Installation Queens | https://support677.github.io/nyc-security-guides/home-automation-installation-queens/ | https://www.abstractenterprisessecuritysystems.com/home-automation-installation-queens
 2026-12-09 | Lorex Camera Installation Queens | https://support677.github.io/nyc-security-guides/lorex-camera-installation-queens/ | https://www.abstractenterprisessecuritysystems.com/lorex-camera-installation-queens
+2026-12-09 | Blink Camera Repair NYC | https://support677.github.io/nyc-security-guides/blink-camera-repair-nyc/ | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-nyc
+2026-12-09 | CCTV Repair NYC | https://support677.github.io/nyc-security-guides/cctv-repair-nyc/ | https://www.abstractenterprisessecuritysystems.com/cctv-repair-nyc
+2026-12-09 | Low Voltage Installation Queens | https://support677.github.io/nyc-security-guides/low-voltage-installation-queens/ | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-queens

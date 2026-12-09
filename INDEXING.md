@@ -362,3 +362,6 @@
 2026-12-09 | https://support677.github.io/nyc-security-guides/home-automation-putnam-county/ | QUEUED
 2026-12-09 | https://support677.github.io/nyc-security-guides/home-automation-installation-queens/ | QUEUED
 2026-12-09 | https://support677.github.io/nyc-security-guides/lorex-camera-installation-queens/ | QUEUED
+2026-12-09 | https://support677.github.io/nyc-security-guides/blink-camera-repair-nyc/ | QUEUED
+2026-12-09 | https://support677.github.io/nyc-security-guides/cctv-repair-nyc/ | QUEUED
+2026-12-09 | https://support677.github.io/nyc-security-guides/low-voltage-installation-queens/ | QUEUED
