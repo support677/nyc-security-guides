@@ -359,3 +359,6 @@
 2026-12-08 | https://support677.github.io/nyc-security-guides/floodlight-camera-installation-queens/ | QUEUED
 2026-12-08 | https://support677.github.io/nyc-security-guides/guarding-vision-app-support-repair-queens/ | QUEUED
 2026-12-08 | https://support677.github.io/nyc-security-guides/hik-connect-app-support-repair-queens/ | QUEUED
+2026-12-09 | https://support677.github.io/nyc-security-guides/home-automation-putnam-county/ | QUEUED
+2026-12-09 | https://support677.github.io/nyc-security-guides/home-automation-installation-queens/ | QUEUED
+2026-12-09 | https://support677.github.io/nyc-security-guides/lorex-camera-installation-queens/ | QUEUED
