@@ -230,3 +230,9 @@ AV Sound Installation Queens
 2026-12-09 | cctv-repair-nyc | https://www.abstractenterprisessecuritysystems.com/images/cctv-repair/cctv-repair-bronx-dome-camera-moisture-repair.webp | AI placeholder — swap for real job photo
 2026-12-09 | low-voltage-installation-queens | https://www.abstractenterprisessecuritysystems.com/images/low-voltage/low-voltage-installation-bronx-04-metal-stud-rough-in.jpg | AI placeholder — swap for real job photo
 2026-12-09 | low-voltage-installation-queens | https://www.abstractenterprisessecuritysystems.com/images/low-voltage/low-voltage-installation-bronx-idf-patch-panel-build.jpg | AI placeholder — swap for real job photo
+2026-12-09 | network-cable-repair-queens | https://www.abstractenterprisessecuritysystems.com/images/cat6-repair/cat6-repair-astoria-tone-generator-and-probe-at-bundle.webp | AI placeholder — swap for real job photo
+2026-12-09 | network-cable-repair-queens | https://www.abstractenterprisessecuritysystems.com/images/cat6-repair/cat6-repair-astoria-split-jacket-at-steel-frame.webp | AI placeholder — swap for real job photo
+2026-12-09 | network-installation-queens | https://www.abstractenterprisessecuritysystems.com/images/network/network-installation-bronx-wireless-access-point-ceiling-install.webp | AI placeholder — swap for real job photo
+2026-12-09 | network-installation-queens | https://www.abstractenterprisessecuritysystems.com/images/network/network-installation-bronx-finished-network-rack-firewall-ups.webp | AI placeholder — swap for real job photo
+2026-12-09 | nvr-installation-queens | https://www.abstractenterprisessecuritysystems.com/images/dvr-nvr-repair/dvr-nvr-repair-nvr-poe-switch-rack-repair.webp | AI placeholder — swap for real job photo
+2026-12-09 | nvr-installation-queens | https://www.abstractenterprisessecuritysystems.com/images/nvr-installation/nvr-installation-bronx-per-channel-bitrate-readout.webp | AI placeholder — swap for real job photo

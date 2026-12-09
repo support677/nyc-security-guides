@@ -364,3 +364,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-12-09 | Blink Camera Repair NYC | https://support677.github.io/nyc-security-guides/blink-camera-repair-nyc/ | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-nyc
 2026-12-09 | CCTV Repair NYC | https://support677.github.io/nyc-security-guides/cctv-repair-nyc/ | https://www.abstractenterprisessecuritysystems.com/cctv-repair-nyc
 2026-12-09 | Low Voltage Installation Queens | https://support677.github.io/nyc-security-guides/low-voltage-installation-queens/ | https://www.abstractenterprisessecuritysystems.com/low-voltage-installation-queens
+2026-12-09 | Network Cable Repair Queens | https://support677.github.io/nyc-security-guides/network-cable-repair-queens/ | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-queens
+2026-12-09 | Network Installation Queens | https://support677.github.io/nyc-security-guides/network-installation-queens/ | https://www.abstractenterprisessecuritysystems.com/network-installation-queens
+2026-12-09 | NVR Installation Queens | https://support677.github.io/nyc-security-guides/nvr-installation-queens/ | https://www.abstractenterprisessecuritysystems.com/nvr-installation-queens

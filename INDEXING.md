@@ -365,3 +365,6 @@
 2026-12-09 | https://support677.github.io/nyc-security-guides/blink-camera-repair-nyc/ | QUEUED
 2026-12-09 | https://support677.github.io/nyc-security-guides/cctv-repair-nyc/ | QUEUED
 2026-12-09 | https://support677.github.io/nyc-security-guides/low-voltage-installation-queens/ | QUEUED
+2026-12-09 | https://support677.github.io/nyc-security-guides/network-cable-repair-queens/ | QUEUED
+2026-12-09 | https://support677.github.io/nyc-security-guides/network-installation-queens/ | QUEUED
+2026-12-09 | https://support677.github.io/nyc-security-guides/nvr-installation-queens/ | QUEUED
