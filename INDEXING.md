@@ -61,17 +61,17 @@
 2026-11-11 | https://support677.github.io/nyc-security-guides/security-camera-maintenance-nyc/ | REQUESTED 2026-11-25
 2026-11-11 | https://support677.github.io/nyc-security-guides/smart-lock-installation-nyc/ | REQUESTED 2026-11-25
 2026-11-11 | https://support677.github.io/nyc-security-guides/smart-pss-support-setup-nyc/ | REQUESTED 2026-11-25
-2026-11-11 | https://support677.github.io/nyc-security-guides/solar-surveillance-trailer-nyc/ | QUEUED
-2026-11-12 | https://support677.github.io/nyc-security-guides/sonos-installation-nyc/ | QUEUED
-2026-11-12 | https://support677.github.io/nyc-security-guides/soundbar-installation-nyc/ | QUEUED
+2026-11-11 | https://support677.github.io/nyc-security-guides/solar-surveillance-trailer-nyc/ | REQUESTED 2026-12-10 (manual session, Chrome support@)
+2026-11-12 | https://support677.github.io/nyc-security-guides/sonos-installation-nyc/ | REQUESTED 2026-12-10 (manual session, Chrome support@)
+2026-11-12 | https://support677.github.io/nyc-security-guides/soundbar-installation-nyc/ | REQUESTED 2026-12-10 (manual session, Chrome support@)
 2026-11-12 | https://support677.github.io/nyc-security-guides/super-live-plus-app-support-repair-nyc/ | QUEUED
-2026-11-12 | https://support677.github.io/nyc-security-guides/security-camera-installation-long-island-ny/ | QUEUED
-2026-11-12 | https://support677.github.io/nyc-security-guides/intercom-installation-long-island-ny/ | QUEUED
-2026-11-12 | https://support677.github.io/nyc-security-guides/intercom-repair-long-island/ | QUEUED
-2026-11-12 | https://support677.github.io/nyc-security-guides/access-control-installation-long-island/ | QUEUED
-2026-11-12 | https://support677.github.io/nyc-security-guides/security-camera-repair-long-island/ | QUEUED
-2026-11-12 | https://support677.github.io/nyc-security-guides/door-buzzer-repair-long-island-ny/ | QUEUED
-2026-11-12 | https://support677.github.io/nyc-security-guides/alarm-installation-long-island/ | QUEUED
+2026-11-12 | https://support677.github.io/nyc-security-guides/security-camera-installation-long-island-ny/ | REQUESTED 2026-12-10 (manual session, Chrome support@)
+2026-11-12 | https://support677.github.io/nyc-security-guides/intercom-installation-long-island-ny/ | REQUESTED 2026-12-10 (manual session, Chrome support@)
+2026-11-12 | https://support677.github.io/nyc-security-guides/intercom-repair-long-island/ | REQUESTED 2026-12-10 (manual session, Chrome support@)
+2026-11-12 | https://support677.github.io/nyc-security-guides/access-control-installation-long-island/ | REQUESTED 2026-12-10 (manual session, Chrome support@)
+2026-11-12 | https://support677.github.io/nyc-security-guides/security-camera-repair-long-island/ | REQUESTED 2026-12-10 (manual session, Chrome support@)
+2026-11-12 | https://support677.github.io/nyc-security-guides/door-buzzer-repair-long-island-ny/ | REQUESTED 2026-12-10 (manual session, Chrome support@)
+2026-11-12 | https://support677.github.io/nyc-security-guides/alarm-installation-long-island/ | REQUESTED 2026-12-10 (manual session, Chrome support@)
 2026-11-12 | https://support677.github.io/nyc-security-guides/commercial-security-camera-installation-long-island/ | QUEUED
 2026-11-12 | https://support677.github.io/nyc-security-guides/doorbell-camera-installation-long-island/ | QUEUED
 2026-11-13 | https://support677.github.io/nyc-security-guides/security-camera-installation-hudson-valley-ny/ | QUEUED
