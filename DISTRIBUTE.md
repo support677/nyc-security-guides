@@ -367,3 +367,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-12-09 | Network Cable Repair Queens | https://support677.github.io/nyc-security-guides/network-cable-repair-queens/ | https://www.abstractenterprisessecuritysystems.com/network-cable-repair-queens
 2026-12-09 | Network Installation Queens | https://support677.github.io/nyc-security-guides/network-installation-queens/ | https://www.abstractenterprisessecuritysystems.com/network-installation-queens
 2026-12-09 | NVR Installation Queens | https://support677.github.io/nyc-security-guides/nvr-installation-queens/ | https://www.abstractenterprisessecuritysystems.com/nvr-installation-queens
+2026-12-09 | CCTV Repair Long Island | https://support677.github.io/nyc-security-guides/cctv-repair-long-island/ | https://www.abstractenterprisessecuritysystems.com/cctv-repair-long-island
+2026-12-09 | Parking Lot Camera Installation Queens | https://support677.github.io/nyc-security-guides/parking-lot-camera-installation-queens/ | https://www.abstractenterprisessecuritysystems.com/parking-lot-camera-installation-queens
+2026-12-09 | Property Management Security Queens | https://support677.github.io/nyc-security-guides/property-management-security-queens/ | https://www.abstractenterprisessecuritysystems.com/property-management-security-queens
