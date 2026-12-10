@@ -374,3 +374,6 @@
 2026-12-10 | https://support677.github.io/nyc-security-guides/blink-camera-repair-hudson-valley/ | QUEUED
 2026-12-10 | https://support677.github.io/nyc-security-guides/intercom-repair-staten-island/ | QUEUED
 2026-12-10 | https://support677.github.io/nyc-security-guides/access-control-installation-staten-island/ | QUEUED
+2026-12-10 | https://support677.github.io/nyc-security-guides/blink-camera-repair-long-island/ | QUEUED
+2026-12-10 | https://support677.github.io/nyc-security-guides/security-camera-repair-staten-island/ | QUEUED
+2026-12-10 | https://support677.github.io/nyc-security-guides/alarm-installation-staten-island/ | QUEUED
