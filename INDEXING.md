@@ -377,3 +377,6 @@
 2026-12-10 | https://support677.github.io/nyc-security-guides/blink-camera-repair-long-island/ | QUEUED
 2026-12-10 | https://support677.github.io/nyc-security-guides/security-camera-repair-staten-island/ | QUEUED
 2026-12-10 | https://support677.github.io/nyc-security-guides/alarm-installation-staten-island/ | QUEUED
+2026-12-10 | https://support677.github.io/nyc-security-guides/cctv-repair-hudson-valley/ | QUEUED
+2026-12-10 | https://support677.github.io/nyc-security-guides/commercial-security-camera-installation-staten-island/ | QUEUED
+2026-12-10 | https://support677.github.io/nyc-security-guides/doorbell-camera-installation-staten-island/ | QUEUED
