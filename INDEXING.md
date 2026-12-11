@@ -389,3 +389,6 @@
 2026-12-11 | https://support677.github.io/nyc-security-guides/alarm-installation-nassau-county/ | QUEUED
 2026-12-11 | https://support677.github.io/nyc-security-guides/commercial-security-camera-installation-nassau-county/ | QUEUED
 2026-12-11 | https://support677.github.io/nyc-security-guides/doorbell-camera-installation-nassau-county/ | QUEUED
+2026-12-11 | https://support677.github.io/nyc-security-guides/residential-security-camera-installation-nassau-county/ | QUEUED
+2026-12-11 | https://support677.github.io/nyc-security-guides/tv-installation-nassau-county/ | QUEUED
+2026-12-11 | https://support677.github.io/nyc-security-guides/cat6-installation-nassau-county/ | QUEUED
