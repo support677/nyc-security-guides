@@ -383,3 +383,6 @@
 2026-12-10 | https://support677.github.io/nyc-security-guides/residential-security-camera-installation-staten-island/ | QUEUED
 2026-12-10 | https://support677.github.io/nyc-security-guides/tv-installation-staten-island/ | QUEUED
 2026-12-10 | https://support677.github.io/nyc-security-guides/cat6-installation-staten-island/ | QUEUED
+2026-12-11 | https://support677.github.io/nyc-security-guides/intercom-repair-nassau-county/ | QUEUED
+2026-12-11 | https://support677.github.io/nyc-security-guides/access-control-installation-nassau-county/ | QUEUED
+2026-12-11 | https://support677.github.io/nyc-security-guides/security-camera-repair-nassau-county/ | QUEUED
