@@ -386,3 +386,6 @@
 2026-12-11 | https://support677.github.io/nyc-security-guides/intercom-repair-nassau-county/ | QUEUED
 2026-12-11 | https://support677.github.io/nyc-security-guides/access-control-installation-nassau-county/ | QUEUED
 2026-12-11 | https://support677.github.io/nyc-security-guides/security-camera-repair-nassau-county/ | QUEUED
+2026-12-11 | https://support677.github.io/nyc-security-guides/alarm-installation-nassau-county/ | QUEUED
+2026-12-11 | https://support677.github.io/nyc-security-guides/commercial-security-camera-installation-nassau-county/ | QUEUED
+2026-12-11 | https://support677.github.io/nyc-security-guides/doorbell-camera-installation-nassau-county/ | QUEUED
