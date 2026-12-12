@@ -401,3 +401,6 @@
 2026-12-12 | https://support677.github.io/nyc-security-guides/residential-security-camera-installation-suffolk-county/ | QUEUED
 2026-12-12 | https://support677.github.io/nyc-security-guides/tv-installation-suffolk-county/ | QUEUED
 2026-12-12 | https://support677.github.io/nyc-security-guides/cat6-installation-suffolk-county/ | QUEUED
+2026-12-12 | https://support677.github.io/nyc-security-guides/structured-cabling-installation-staten-island/ | QUEUED
+2026-12-12 | https://support677.github.io/nyc-security-guides/intercom-repair-dutchess-county/ | QUEUED
+2026-12-12 | https://support677.github.io/nyc-security-guides/access-control-installation-dutchess-county/ | QUEUED
