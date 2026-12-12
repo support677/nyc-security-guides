@@ -398,3 +398,6 @@
 2026-12-12 | https://support677.github.io/nyc-security-guides/alarm-installation-suffolk-county/ | QUEUED
 2026-12-12 | https://support677.github.io/nyc-security-guides/commercial-security-camera-installation-suffolk-county/ | QUEUED
 2026-12-12 | https://support677.github.io/nyc-security-guides/doorbell-camera-installation-suffolk-county/ | QUEUED
+2026-12-12 | https://support677.github.io/nyc-security-guides/residential-security-camera-installation-suffolk-county/ | QUEUED
+2026-12-12 | https://support677.github.io/nyc-security-guides/tv-installation-suffolk-county/ | QUEUED
+2026-12-12 | https://support677.github.io/nyc-security-guides/cat6-installation-suffolk-county/ | QUEUED
