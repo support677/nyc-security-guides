@@ -392,3 +392,6 @@
 2026-12-11 | https://support677.github.io/nyc-security-guides/residential-security-camera-installation-nassau-county/ | QUEUED
 2026-12-11 | https://support677.github.io/nyc-security-guides/tv-installation-nassau-county/ | QUEUED
 2026-12-11 | https://support677.github.io/nyc-security-guides/cat6-installation-nassau-county/ | QUEUED
+2026-12-11 | https://support677.github.io/nyc-security-guides/intercom-repair-suffolk-county/ | QUEUED
+2026-12-11 | https://support677.github.io/nyc-security-guides/access-control-installation-suffolk-county/ | QUEUED
+2026-12-11 | https://support677.github.io/nyc-security-guides/security-camera-repair-suffolk-county/ | QUEUED
