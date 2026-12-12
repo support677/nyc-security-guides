@@ -395,3 +395,6 @@
 2026-12-11 | https://support677.github.io/nyc-security-guides/intercom-repair-suffolk-county/ | QUEUED
 2026-12-11 | https://support677.github.io/nyc-security-guides/access-control-installation-suffolk-county/ | QUEUED
 2026-12-11 | https://support677.github.io/nyc-security-guides/security-camera-repair-suffolk-county/ | QUEUED
+2026-12-12 | https://support677.github.io/nyc-security-guides/alarm-installation-suffolk-county/ | QUEUED
+2026-12-12 | https://support677.github.io/nyc-security-guides/commercial-security-camera-installation-suffolk-county/ | QUEUED
+2026-12-12 | https://support677.github.io/nyc-security-guides/doorbell-camera-installation-suffolk-county/ | QUEUED
