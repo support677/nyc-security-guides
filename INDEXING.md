@@ -407,3 +407,6 @@
 2026-12-12 | https://support677.github.io/nyc-security-guides/security-camera-repair-dutchess-county/ | QUEUED
 2026-12-12 | https://support677.github.io/nyc-security-guides/alarm-installation-dutchess-county/ | QUEUED
 2026-12-12 | https://support677.github.io/nyc-security-guides/commercial-security-camera-installation-dutchess-county/ | QUEUED
+2026-12-13 | https://support677.github.io/nyc-security-guides/doorbell-camera-installation-dutchess-county/ | QUEUED
+2026-12-13 | https://support677.github.io/nyc-security-guides/residential-security-camera-installation-dutchess-county/ | QUEUED
+2026-12-13 | https://support677.github.io/nyc-security-guides/tv-installation-dutchess-county/ | QUEUED
