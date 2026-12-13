@@ -404,3 +404,6 @@
 2026-12-12 | https://support677.github.io/nyc-security-guides/structured-cabling-installation-staten-island/ | QUEUED
 2026-12-12 | https://support677.github.io/nyc-security-guides/intercom-repair-dutchess-county/ | QUEUED
 2026-12-12 | https://support677.github.io/nyc-security-guides/access-control-installation-dutchess-county/ | QUEUED
+2026-12-12 | https://support677.github.io/nyc-security-guides/security-camera-repair-dutchess-county/ | QUEUED
+2026-12-12 | https://support677.github.io/nyc-security-guides/alarm-installation-dutchess-county/ | QUEUED
+2026-12-12 | https://support677.github.io/nyc-security-guides/commercial-security-camera-installation-dutchess-county/ | QUEUED
