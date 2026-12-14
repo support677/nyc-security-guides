@@ -419,3 +419,6 @@
 2026-12-13 | https://support677.github.io/nyc-security-guides/commercial-security-camera-installation-orange-county/ | QUEUED
 2026-12-13 | https://support677.github.io/nyc-security-guides/doorbell-camera-installation-orange-county/ | QUEUED
 2026-12-13 | https://support677.github.io/nyc-security-guides/residential-security-camera-installation-orange-county/ | QUEUED
+2026-12-14 | https://support677.github.io/nyc-security-guides/tv-installation-orange-county/ | QUEUED
+2026-12-14 | https://support677.github.io/nyc-security-guides/cat6-installation-orange-county/ | QUEUED
+2026-12-14 | https://support677.github.io/nyc-security-guides/structured-cabling-installation-dutchess-county/ | QUEUED
