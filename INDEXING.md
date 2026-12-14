@@ -422,3 +422,6 @@
 2026-12-14 | https://support677.github.io/nyc-security-guides/tv-installation-orange-county/ | QUEUED
 2026-12-14 | https://support677.github.io/nyc-security-guides/cat6-installation-orange-county/ | QUEUED
 2026-12-14 | https://support677.github.io/nyc-security-guides/structured-cabling-installation-dutchess-county/ | QUEUED
+2026-12-14 | https://support677.github.io/nyc-security-guides/access-control-installation-putnam-county/ | QUEUED
+2026-12-14 | https://support677.github.io/nyc-security-guides/security-camera-repair-putnam-county/ | QUEUED
+2026-12-14 | https://support677.github.io/nyc-security-guides/alarm-installation-putnam-county/ | QUEUED
