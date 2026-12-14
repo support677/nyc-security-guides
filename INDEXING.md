@@ -425,3 +425,6 @@
 2026-12-14 | https://support677.github.io/nyc-security-guides/access-control-installation-putnam-county/ | QUEUED
 2026-12-14 | https://support677.github.io/nyc-security-guides/security-camera-repair-putnam-county/ | QUEUED
 2026-12-14 | https://support677.github.io/nyc-security-guides/alarm-installation-putnam-county/ | QUEUED
+2026-12-14 | https://support677.github.io/nyc-security-guides/commercial-security-camera-installation-putnam-county/ | QUEUED
+2026-12-14 | https://support677.github.io/nyc-security-guides/doorbell-camera-installation-putnam-county/ | QUEUED
+2026-12-14 | https://support677.github.io/nyc-security-guides/residential-security-camera-installation-putnam-county/ | QUEUED
