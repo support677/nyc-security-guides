@@ -434,3 +434,6 @@
 2026-12-15 | https://support677.github.io/nyc-security-guides/night-owl-camera-repair-nyc/ | QUEUED
 2026-12-15 | https://support677.github.io/nyc-security-guides/smart-home-installation-long-island/ | QUEUED
 2026-12-15 | https://support677.github.io/nyc-security-guides/smart-home-installation-hudson-valley/ | QUEUED
+2026-12-15 | https://support677.github.io/nyc-security-guides/dvr-nvr-repair-nyc/ | QUEUED
+2026-12-15 | https://support677.github.io/nyc-security-guides/eufy-camera-repair-nyc/ | QUEUED
+2026-12-15 | https://support677.github.io/nyc-security-guides/lorex-camera-repair-nyc/ | QUEUED

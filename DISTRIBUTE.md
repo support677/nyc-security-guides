@@ -433,3 +433,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-12-15 | Night Owl Camera Repair NYC | https://support677.github.io/nyc-security-guides/night-owl-camera-repair-nyc/ | https://www.abstractenterprisessecuritysystems.com/night-owl-camera-repair-nyc
 2026-12-15 | Smart Home Installation Long Island | https://support677.github.io/nyc-security-guides/smart-home-installation-long-island/ | https://www.abstractenterprisessecuritysystems.com/smart-home-installation-long-island
 2026-12-15 | Smart Home Installation Hudson Valley | https://support677.github.io/nyc-security-guides/smart-home-installation-hudson-valley/ | https://www.abstractenterprisessecuritysystems.com/smart-home-installation-hudson-valley
+2026-12-15 | DVR NVR Repair NYC | https://support677.github.io/nyc-security-guides/dvr-nvr-repair-nyc/ | https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-nyc
+2026-12-15 | Eufy Camera Repair NYC | https://support677.github.io/nyc-security-guides/eufy-camera-repair-nyc/ | https://www.abstractenterprisessecuritysystems.com/eufy-camera-repair-nyc
+2026-12-15 | Lorex Camera Repair NYC | https://support677.github.io/nyc-security-guides/lorex-camera-repair-nyc/ | https://www.abstractenterprisessecuritysystems.com/lorex-camera-repair-nyc

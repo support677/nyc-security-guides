@@ -77,3 +77,9 @@ Doorbell Camera Installation Suffolk County
 2026-12-15 | smart-home-installation-long-island | https://www.abstractenterprisessecuritysystems.com/images/home-automation-smart-panel-installation.jpg | AI placeholder — swap for real job photo
 2026-12-15 | smart-home-installation-hudson-valley | https://www.abstractenterprisessecuritysystems.com/images/condo-security-camera-installation/condo-security-camera-installation-hudson-valley-dusk-view-over-trees-and-lit-street.webp | AI placeholder — swap for real job photo
 2026-12-15 | smart-home-installation-hudson-valley | https://www.abstractenterprisessecuritysystems.com/images/smart-home/smart-home-troubleshooting-repair.webp | AI placeholder — swap for real job photo
+2026-12-15 | dvr-nvr-repair-nyc | https://www.abstractenterprisessecuritysystems.com/images/camera-repair/nvr-poe-switch-rack-repair.webp | AI placeholder — swap for real job photo
+2026-12-15 | dvr-nvr-repair-nyc | https://www.abstractenterprisessecuritysystems.com/images/smart-lock-installation/smart-lock-installation-westchester-county-poe-switch-recorder-rack.webp | AI placeholder — swap for real job photo
+2026-12-15 | eufy-camera-repair-nyc | https://www.abstractenterprisessecuritysystems.com/images/smart-home/video-doorbell-installation-brick-entry.webp | AI placeholder — swap for real job photo
+2026-12-15 | eufy-camera-repair-nyc | https://www.abstractenterprisessecuritysystems.com/images/fiber-optic-installation/fiber-optic-installation-hudson-valley-ceiling-access-point-mount.webp | AI placeholder — swap for real job photo
+2026-12-15 | lorex-camera-repair-nyc | https://www.abstractenterprisessecuritysystems.com/images/camera-repair/cat6-camera-cable-test.webp | AI placeholder — swap for real job photo
+2026-12-15 | lorex-camera-repair-nyc | https://www.abstractenterprisessecuritysystems.com/images/camera-repair/poe-voltage-test-rack.webp | AI placeholder — swap for real job photo
