@@ -64,7 +64,7 @@ Read the current files from the repo first and send full updated contents. Every
 - Append each new guide URL to `INDEXING.md` as `YYYY-MM-DD | <url> | QUEUED` (the Chrome indexing task works that queue).
 - Append the new guide URLs to `DISTRIBUTE.md` (date | phrase | guide url | Abstract Enterprises Security Systems page) — the LinkedIn and social posting tasks pick links from there.
 - DAILY SEARCH CONSOLE RULE (Anwar, Dec 15 2026): the guides go to Google Search Console every single day, no skipped days. Two parts:
-  1. One-by-one "Request indexing": 12 guides a day, or as many as Google allows before its quota message (usually 10-12). Run by the nightly Chrome task (9:41 PM ET) from the `INDEXING.md` queue, signed in as support@abstractenterprisessecuritysystems.com. Only count a guide when Google shows "Indexing requested", then mark it `REQUESTED <date>`.
+  1. One-by-one "Request indexing": 12 guides a day, or as many as Google allows before its quota message (usually 10-12). Run by the nightly Chrome task (9:41 PM ET) from the `INDEXING.md` queue, signed in as support@abstractenterprisessecuritysystems.com. Use whichever open, connected Chrome is signed in to that account: try each one in turn, never stop just because several are open (Anwar, Dec 15 2026). Only count a guide when Google shows "Indexing requested", then mark it `REQUESTED <date>`.
   2. Sitemap: submitted daily by the Render job, logged in `seo/GUIDES-INDEX-LOG.md` in the website repo.
   A day with 0 requests is a failed day: tell Anwar the exact reason (computer off, Chrome not connected, signed out). Never report it as done.
 - The guide builder itself does not submit the sitemap or click anything in Search Console. Its job is to queue every new guide in `INDEXING.md`.

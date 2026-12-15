@@ -64,7 +64,7 @@
 2026-11-11 | https://support677.github.io/nyc-security-guides/solar-surveillance-trailer-nyc/ | REQUESTED 2026-12-10 (manual session, Chrome support@)
 2026-11-12 | https://support677.github.io/nyc-security-guides/sonos-installation-nyc/ | REQUESTED 2026-12-10 (manual session, Chrome support@)
 2026-11-12 | https://support677.github.io/nyc-security-guides/soundbar-installation-nyc/ | REQUESTED 2026-12-10 (manual session, Chrome support@)
-2026-11-12 | https://support677.github.io/nyc-security-guides/super-live-plus-app-support-repair-nyc/ | QUEUED
+2026-11-12 | https://support677.github.io/nyc-security-guides/super-live-plus-app-support-repair-nyc/ | REQUESTED 2026-12-15
 2026-11-12 | https://support677.github.io/nyc-security-guides/security-camera-installation-long-island-ny/ | REQUESTED 2026-12-10 (manual session, Chrome support@)
 2026-11-12 | https://support677.github.io/nyc-security-guides/intercom-installation-long-island-ny/ | REQUESTED 2026-12-10 (manual session, Chrome support@)
 2026-11-12 | https://support677.github.io/nyc-security-guides/intercom-repair-long-island/ | REQUESTED 2026-12-10 (manual session, Chrome support@)
@@ -72,16 +72,16 @@
 2026-11-12 | https://support677.github.io/nyc-security-guides/security-camera-repair-long-island/ | REQUESTED 2026-12-10 (manual session, Chrome support@)
 2026-11-12 | https://support677.github.io/nyc-security-guides/door-buzzer-repair-long-island-ny/ | REQUESTED 2026-12-10 (manual session, Chrome support@)
 2026-11-12 | https://support677.github.io/nyc-security-guides/alarm-installation-long-island/ | REQUESTED 2026-12-10 (manual session, Chrome support@)
-2026-11-12 | https://support677.github.io/nyc-security-guides/commercial-security-camera-installation-long-island/ | QUEUED
-2026-11-12 | https://support677.github.io/nyc-security-guides/doorbell-camera-installation-long-island/ | QUEUED
-2026-11-13 | https://support677.github.io/nyc-security-guides/security-camera-installation-hudson-valley-ny/ | QUEUED
-2026-11-13 | https://support677.github.io/nyc-security-guides/intercom-installation-hudson-valley-ny/ | QUEUED
-2026-11-13 | https://support677.github.io/nyc-security-guides/intercom-repair-hudson-valley/ | QUEUED
-2026-11-13 | https://support677.github.io/nyc-security-guides/access-control-installation-hudson-valley/ | QUEUED
-2026-11-13 | https://support677.github.io/nyc-security-guides/security-camera-repair-hudson-valley/ | QUEUED
-2026-11-13 | https://support677.github.io/nyc-security-guides/door-buzzer-repair-hudson-valley-ny/ | QUEUED
-2026-11-13 | https://support677.github.io/nyc-security-guides/alarm-installation-hudson-valley/ | QUEUED
-2026-11-13 | https://support677.github.io/nyc-security-guides/commercial-security-camera-installation-hudson-valley/ | QUEUED
+2026-11-12 | https://support677.github.io/nyc-security-guides/commercial-security-camera-installation-long-island/ | REQUESTED 2026-12-15
+2026-11-12 | https://support677.github.io/nyc-security-guides/doorbell-camera-installation-long-island/ | REQUESTED 2026-12-15
+2026-11-13 | https://support677.github.io/nyc-security-guides/security-camera-installation-hudson-valley-ny/ | REQUESTED 2026-12-15
+2026-11-13 | https://support677.github.io/nyc-security-guides/intercom-installation-hudson-valley-ny/ | REQUESTED 2026-12-15
+2026-11-13 | https://support677.github.io/nyc-security-guides/intercom-repair-hudson-valley/ | REQUESTED 2026-12-15
+2026-11-13 | https://support677.github.io/nyc-security-guides/access-control-installation-hudson-valley/ | REQUESTED 2026-12-15
+2026-11-13 | https://support677.github.io/nyc-security-guides/security-camera-repair-hudson-valley/ | REQUESTED 2026-12-15
+2026-11-13 | https://support677.github.io/nyc-security-guides/door-buzzer-repair-hudson-valley-ny/ | REQUESTED 2026-12-15
+2026-11-13 | https://support677.github.io/nyc-security-guides/alarm-installation-hudson-valley/ | REQUESTED 2026-12-15
+2026-11-13 | https://support677.github.io/nyc-security-guides/commercial-security-camera-installation-hudson-valley/ | REQUESTED 2026-12-15
 2026-11-13 | https://support677.github.io/nyc-security-guides/doorbell-camera-installation-hudson-valley/ | QUEUED
 2026-11-13 | https://support677.github.io/nyc-security-guides/residential-security-camera-installation-long-island/ | QUEUED
 2026-11-13 | https://support677.github.io/nyc-security-guides/tv-installation-long-island/ | QUEUED
