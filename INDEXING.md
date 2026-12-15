@@ -437,3 +437,6 @@
 2026-12-15 | https://support677.github.io/nyc-security-guides/dvr-nvr-repair-nyc/ | QUEUED
 2026-12-15 | https://support677.github.io/nyc-security-guides/eufy-camera-repair-nyc/ | QUEUED
 2026-12-15 | https://support677.github.io/nyc-security-guides/lorex-camera-repair-nyc/ | QUEUED
+2026-12-15 | https://support677.github.io/nyc-security-guides/reolink-camera-repair-nyc/ | QUEUED
+2026-12-15 | https://support677.github.io/nyc-security-guides/swann-camera-repair-nyc/ | QUEUED
+2026-12-15 | https://support677.github.io/nyc-security-guides/simplisafe-camera-replacement-nyc/ | QUEUED
