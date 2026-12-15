@@ -430,3 +430,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-12-14 | ADT Camera Replacement NYC | https://support677.github.io/nyc-security-guides/adt-camera-replacement-nyc/ | https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-nyc
 2026-12-14 | Smart Home Installation NYC | https://support677.github.io/nyc-security-guides/smart-home-installation-nyc/ | https://www.abstractenterprisessecuritysystems.com/smart-home-installation-nyc
 2026-12-14 | Vivint Camera Replacement NYC | https://support677.github.io/nyc-security-guides/vivint-camera-replacement-nyc/ | https://www.abstractenterprisessecuritysystems.com/vivint-camera-replacement-nyc
+2026-12-15 | Night Owl Camera Repair NYC | https://support677.github.io/nyc-security-guides/night-owl-camera-repair-nyc/ | https://www.abstractenterprisessecuritysystems.com/night-owl-camera-repair-nyc
+2026-12-15 | Smart Home Installation Long Island | https://support677.github.io/nyc-security-guides/smart-home-installation-long-island/ | https://www.abstractenterprisessecuritysystems.com/smart-home-installation-long-island
+2026-12-15 | Smart Home Installation Hudson Valley | https://support677.github.io/nyc-security-guides/smart-home-installation-hudson-valley/ | https://www.abstractenterprisessecuritysystems.com/smart-home-installation-hudson-valley

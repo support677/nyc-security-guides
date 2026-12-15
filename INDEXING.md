@@ -431,3 +431,6 @@
 2026-12-14 | https://support677.github.io/nyc-security-guides/adt-camera-replacement-nyc/ | QUEUED
 2026-12-14 | https://support677.github.io/nyc-security-guides/smart-home-installation-nyc/ | QUEUED
 2026-12-14 | https://support677.github.io/nyc-security-guides/vivint-camera-replacement-nyc/ | QUEUED
+2026-12-15 | https://support677.github.io/nyc-security-guides/night-owl-camera-repair-nyc/ | QUEUED
+2026-12-15 | https://support677.github.io/nyc-security-guides/smart-home-installation-long-island/ | QUEUED
+2026-12-15 | https://support677.github.io/nyc-security-guides/smart-home-installation-hudson-valley/ | QUEUED
