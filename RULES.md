@@ -63,7 +63,11 @@ Read the current files from the repo first and send full updated contents. Every
 - Verify each new URL with Firecrawl (GitHub Pages can take 1–3 min; retry once after a wait). Report any that 404.
 - Append each new guide URL to `INDEXING.md` as `YYYY-MM-DD | <url> | QUEUED` (the Chrome indexing task works that queue).
 - Append the new guide URLs to `DISTRIBUTE.md` (date | phrase | guide url | Abstract Enterprises Security Systems page) — the LinkedIn and social posting tasks pick links from there.
-- Do NOT submit the sitemap by API: the Search Console property is owned by support@abstractenterprisessecuritysystems.com (not the openeyesales Composio connection). The sitemap was submitted once in the UI; Google re-reads it on its own.
+- DAILY SEARCH CONSOLE RULE (Anwar, Dec 15 2026): the guides go to Google Search Console every single day, no skipped days. Two parts:
+  1. One-by-one "Request indexing": 12 guides a day, or as many as Google allows before its quota message (usually 10-12). Run by the nightly Chrome task (9:41 PM ET) from the `INDEXING.md` queue, signed in as support@abstractenterprisessecuritysystems.com. Only count a guide when Google shows "Indexing requested", then mark it `REQUESTED <date>`.
+  2. Sitemap: submitted daily by the Render job, logged in `seo/GUIDES-INDEX-LOG.md` in the website repo.
+  A day with 0 requests is a failed day: tell Anwar the exact reason (computer off, Chrome not connected, signed out). Never report it as done.
+- The guide builder itself does not submit the sitemap or click anything in Search Console. Its job is to queue every new guide in `INDEXING.md`.
 
 GSC_VERIFIED: yes (Nov 7 2026)
 GSC_ACCOUNT: support@abstractenterprisessecuritysystems.com — kept separate from openeyesales (main Abstract Enterprises Security Systems site) so the guides get their own daily "Request indexing" allowance
