@@ -439,3 +439,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-12-15 | Reolink Camera Repair NYC | https://support677.github.io/nyc-security-guides/reolink-camera-repair-nyc/ | https://www.abstractenterprisessecuritysystems.com/reolink-camera-repair-nyc
 2026-12-15 | Swann Camera Repair NYC | https://support677.github.io/nyc-security-guides/swann-camera-repair-nyc/ | https://www.abstractenterprisessecuritysystems.com/swann-camera-repair-nyc
 2026-12-15 | SimpliSafe Camera Replacement NYC | https://support677.github.io/nyc-security-guides/simplisafe-camera-replacement-nyc/ | https://www.abstractenterprisessecuritysystems.com/simplisafe-camera-replacement-nyc
+2026-12-15 | Dahua Camera Repair NYC | https://support677.github.io/nyc-security-guides/dahua-camera-repair-nyc/ | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-nyc
+2026-12-15 | TV Installation Putnam County | https://support677.github.io/nyc-security-guides/tv-installation-putnam-county/ | https://www.abstractenterprisessecuritysystems.com/tv-installation-putnam-county
+2026-12-15 | Cat6 Installation Putnam County | https://support677.github.io/nyc-security-guides/cat6-installation-putnam-county/ | https://www.abstractenterprisessecuritysystems.com/cat6-installation-putnam-county
