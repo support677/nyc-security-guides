@@ -443,3 +443,6 @@
 2026-12-15 | https://support677.github.io/nyc-security-guides/dahua-camera-repair-nyc/ | QUEUED
 2026-12-15 | https://support677.github.io/nyc-security-guides/tv-installation-putnam-county/ | QUEUED
 2026-12-15 | https://support677.github.io/nyc-security-guides/cat6-installation-putnam-county/ | QUEUED
+2026-12-16 | https://support677.github.io/nyc-security-guides/adt-camera-replacement-long-island/ | QUEUED
+2026-12-16 | https://support677.github.io/nyc-security-guides/vivint-camera-replacement-long-island/ | QUEUED
+2026-12-16 | https://support677.github.io/nyc-security-guides/structured-cabling-installation-orange-county/ | QUEUED
