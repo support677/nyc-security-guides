@@ -446,3 +446,6 @@
 2026-12-16 | https://support677.github.io/nyc-security-guides/adt-camera-replacement-long-island/ | QUEUED
 2026-12-16 | https://support677.github.io/nyc-security-guides/vivint-camera-replacement-long-island/ | QUEUED
 2026-12-16 | https://support677.github.io/nyc-security-guides/structured-cabling-installation-orange-county/ | QUEUED
+2026-12-16 | https://support677.github.io/nyc-security-guides/mag-lock-installation-nyc/ | QUEUED
+2026-12-16 | https://support677.github.io/nyc-security-guides/dvr-nvr-repair-long-island/ | QUEUED
+2026-12-16 | https://support677.github.io/nyc-security-guides/lorex-camera-repair-long-island/ | QUEUED
