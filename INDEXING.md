@@ -458,3 +458,6 @@
 2026-12-17 | https://support677.github.io/nyc-security-guides/mag-lock-installation-hudson-valley/ | QUEUED
 2026-12-17 | https://support677.github.io/nyc-security-guides/eufy-camera-repair-long-island/ | QUEUED
 2026-12-17 | https://support677.github.io/nyc-security-guides/reolink-camera-repair-long-island/ | QUEUED
+2026-12-17 | https://support677.github.io/nyc-security-guides/simplisafe-camera-replacement-long-island/ | QUEUED
+2026-12-17 | https://support677.github.io/nyc-security-guides/swann-camera-repair-long-island/ | QUEUED
+2026-12-17 | https://support677.github.io/nyc-security-guides/mag-lock-installation-brooklyn/ | QUEUED
