@@ -455,3 +455,6 @@
 2026-12-16 | https://support677.github.io/nyc-security-guides/security-camera-repair-rockland-county/ | QUEUED
 2026-12-16 | https://support677.github.io/nyc-security-guides/alarm-installation-rockland-county/ | QUEUED
 2026-12-16 | https://support677.github.io/nyc-security-guides/commercial-security-camera-installation-rockland-county/ | QUEUED
+2026-12-17 | https://support677.github.io/nyc-security-guides/mag-lock-installation-hudson-valley/ | QUEUED
+2026-12-17 | https://support677.github.io/nyc-security-guides/eufy-camera-repair-long-island/ | QUEUED
+2026-12-17 | https://support677.github.io/nyc-security-guides/reolink-camera-repair-long-island/ | QUEUED
