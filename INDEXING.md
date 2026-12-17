@@ -461,3 +461,6 @@
 2026-12-17 | https://support677.github.io/nyc-security-guides/simplisafe-camera-replacement-long-island/ | QUEUED
 2026-12-17 | https://support677.github.io/nyc-security-guides/swann-camera-repair-long-island/ | QUEUED
 2026-12-17 | https://support677.github.io/nyc-security-guides/mag-lock-installation-brooklyn/ | QUEUED
+2026-12-17 | https://support677.github.io/nyc-security-guides/adt-camera-replacement-hudson-valley/ | QUEUED
+2026-12-17 | https://support677.github.io/nyc-security-guides/doorbell-camera-installation-rockland-county/ | QUEUED
+2026-12-17 | https://support677.github.io/nyc-security-guides/residential-security-camera-installation-rockland-county/ | QUEUED
