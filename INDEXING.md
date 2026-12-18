@@ -464,3 +464,6 @@
 2026-12-17 | https://support677.github.io/nyc-security-guides/adt-camera-replacement-hudson-valley/ | QUEUED
 2026-12-17 | https://support677.github.io/nyc-security-guides/doorbell-camera-installation-rockland-county/ | QUEUED
 2026-12-17 | https://support677.github.io/nyc-security-guides/residential-security-camera-installation-rockland-county/ | QUEUED
+2026-12-17 | https://support677.github.io/nyc-security-guides/dahua-camera-repair-long-island/ | QUEUED
+2026-12-17 | https://support677.github.io/nyc-security-guides/vivint-camera-replacement-hudson-valley/ | QUEUED
+2026-12-17 | https://support677.github.io/nyc-security-guides/access-control-installation-ulster-county/ | QUEUED
