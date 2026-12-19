@@ -485,3 +485,6 @@
 2026-12-19 | https://support677.github.io/nyc-security-guides/swann-camera-repair-hudson-valley/ | QUEUED
 2026-12-19 | https://support677.github.io/nyc-security-guides/residential-security-camera-installation-ulster-county/ | QUEUED
 2026-12-19 | https://support677.github.io/nyc-security-guides/tv-installation-rockland-county/ | QUEUED
+2026-12-19 | https://support677.github.io/nyc-security-guides/cat6-installation-rockland-county/ | QUEUED
+2026-12-19 | https://support677.github.io/nyc-security-guides/structured-cabling-installation-putnam-county/ | QUEUED
+2026-12-19 | https://support677.github.io/nyc-security-guides/2n-intercom-queens/ | QUEUED
