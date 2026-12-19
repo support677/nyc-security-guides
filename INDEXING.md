@@ -479,3 +479,6 @@
 2026-12-18 | https://support677.github.io/nyc-security-guides/eufy-camera-repair-hudson-valley/ | QUEUED
 2026-12-18 | https://support677.github.io/nyc-security-guides/commercial-security-camera-installation-westchester-county/ | QUEUED
 2026-12-18 | https://support677.github.io/nyc-security-guides/mag-lock-installation-queens/ | QUEUED
+2026-12-19 | https://support677.github.io/nyc-security-guides/reolink-camera-repair-hudson-valley/ | QUEUED
+2026-12-19 | https://support677.github.io/nyc-security-guides/mag-lock-installation-bronx/ | QUEUED
+2026-12-19 | https://support677.github.io/nyc-security-guides/doorbell-camera-installation-ulster-county/ | QUEUED
