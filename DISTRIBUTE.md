@@ -487,3 +487,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-12-19 | Cat6 Installation Rockland County | https://support677.github.io/nyc-security-guides/cat6-installation-rockland-county/ | https://www.abstractenterprisessecuritysystems.com/cat6-installation-rockland-county
 2026-12-19 | Structured Cabling Installation Putnam County | https://support677.github.io/nyc-security-guides/structured-cabling-installation-putnam-county/ | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-putnam-county
 2026-12-19 | 2N Intercom Queens | https://support677.github.io/nyc-security-guides/2n-intercom-queens/ | https://www.abstractenterprisessecuritysystems.com/2n-intercom-queens
+2026-12-19 | ADT Camera Replacement Brooklyn | https://support677.github.io/nyc-security-guides/adt-camera-replacement-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/adt-camera-replacement-brooklyn
+2026-12-19 | Aiphone Intercom Bronx | https://support677.github.io/nyc-security-guides/aiphone-intercom-bronx/ | https://www.abstractenterprisessecuritysystems.com/aiphone-intercom-bronx
+2026-12-19 | Akuvox Intercom Queens | https://support677.github.io/nyc-security-guides/akuvox-intercom-queens/ | https://www.abstractenterprisessecuritysystems.com/akuvox-intercom-queens
