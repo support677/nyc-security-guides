@@ -491,3 +491,6 @@
 2026-12-19 | https://support677.github.io/nyc-security-guides/adt-camera-replacement-brooklyn/ | QUEUED
 2026-12-19 | https://support677.github.io/nyc-security-guides/aiphone-intercom-bronx/ | QUEUED
 2026-12-19 | https://support677.github.io/nyc-security-guides/akuvox-intercom-queens/ | QUEUED
+2026-12-20 | https://support677.github.io/nyc-security-guides/simplisafe-camera-replacement-hudson-valley/ | QUEUED
+2026-12-20 | https://support677.github.io/nyc-security-guides/mag-lock-installation-manhattan/ | QUEUED
+2026-12-20 | https://support677.github.io/nyc-security-guides/doorbell-camera-installation-westchester-county/ | QUEUED
