@@ -497,3 +497,6 @@
 2026-12-20 | https://support677.github.io/nyc-security-guides/residential-security-camera-installation-westchester-county/ | QUEUED
 2026-12-20 | https://support677.github.io/nyc-security-guides/tv-installation-ulster-county/ | QUEUED
 2026-12-20 | https://support677.github.io/nyc-security-guides/cat6-installation-ulster-county/ | QUEUED
+2026-12-20 | https://support677.github.io/nyc-security-guides/structured-cabling-installation-suffolk-county/ | QUEUED
+2026-12-20 | https://support677.github.io/nyc-security-guides/2n-intercom-bronx/ | QUEUED
+2026-12-20 | https://support677.github.io/nyc-security-guides/adt-camera-replacement-bronx/ | QUEUED
