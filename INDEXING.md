@@ -494,3 +494,6 @@
 2026-12-20 | https://support677.github.io/nyc-security-guides/simplisafe-camera-replacement-hudson-valley/ | QUEUED
 2026-12-20 | https://support677.github.io/nyc-security-guides/mag-lock-installation-manhattan/ | QUEUED
 2026-12-20 | https://support677.github.io/nyc-security-guides/doorbell-camera-installation-westchester-county/ | QUEUED
+2026-12-20 | https://support677.github.io/nyc-security-guides/residential-security-camera-installation-westchester-county/ | QUEUED
+2026-12-20 | https://support677.github.io/nyc-security-guides/tv-installation-ulster-county/ | QUEUED
+2026-12-20 | https://support677.github.io/nyc-security-guides/cat6-installation-ulster-county/ | QUEUED
