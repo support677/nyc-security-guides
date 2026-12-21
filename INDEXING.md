@@ -506,3 +506,6 @@
 2026-12-21 | https://support677.github.io/nyc-security-guides/apartment-building-security-systems-bronx/ | QUEUED
 2026-12-21 | https://support677.github.io/nyc-security-guides/av-sound-installation-staten-island/ | QUEUED
 2026-12-21 | https://support677.github.io/nyc-security-guides/avigilon-intercom-queens/ | QUEUED
+2026-12-21 | https://support677.github.io/nyc-security-guides/blink-camera-repair-brooklyn/ | QUEUED
+2026-12-21 | https://support677.github.io/nyc-security-guides/cat6-repair-staten-island/ | QUEUED
+2026-12-21 | https://support677.github.io/nyc-security-guides/cctv-installation-staten-island/ | QUEUED

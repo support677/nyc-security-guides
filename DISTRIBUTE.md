@@ -505,3 +505,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-12-21 | Apartment Building Security Systems Bronx | https://support677.github.io/nyc-security-guides/apartment-building-security-systems-bronx/ | https://www.abstractenterprisessecuritysystems.com/apartment-building-security-systems-bronx
 2026-12-21 | AV Sound Installation Staten Island | https://support677.github.io/nyc-security-guides/av-sound-installation-staten-island/ | https://www.abstractenterprisessecuritysystems.com/av-sound-installation-staten-island
 2026-12-21 | Avigilon Intercom Queens | https://support677.github.io/nyc-security-guides/avigilon-intercom-queens/ | https://www.abstractenterprisessecuritysystems.com/avigilon-intercom-queens
+2026-12-21 | Blink Camera Repair Brooklyn | https://support677.github.io/nyc-security-guides/blink-camera-repair-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-brooklyn
+2026-12-21 | Cat6 Repair Staten Island | https://support677.github.io/nyc-security-guides/cat6-repair-staten-island/ | https://www.abstractenterprisessecuritysystems.com/cat6-repair-staten-island
+2026-12-21 | CCTV Installation Staten Island | https://support677.github.io/nyc-security-guides/cctv-installation-staten-island/ | https://www.abstractenterprisessecuritysystems.com/cctv-installation-staten-island
