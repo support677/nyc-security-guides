@@ -509,3 +509,6 @@
 2026-12-21 | https://support677.github.io/nyc-security-guides/blink-camera-repair-brooklyn/ | QUEUED
 2026-12-21 | https://support677.github.io/nyc-security-guides/cat6-repair-staten-island/ | QUEUED
 2026-12-21 | https://support677.github.io/nyc-security-guides/cctv-installation-staten-island/ | QUEUED
+2026-12-21 | https://support677.github.io/nyc-security-guides/cctv-repair-brooklyn/ | QUEUED
+2026-12-21 | https://support677.github.io/nyc-security-guides/co-op-security-camera-installation-bronx/ | QUEUED
+2026-12-21 | https://support677.github.io/nyc-security-guides/co-op-security-systems-manhattan/ | QUEUED

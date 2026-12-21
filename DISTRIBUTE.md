@@ -508,3 +508,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-12-21 | Blink Camera Repair Brooklyn | https://support677.github.io/nyc-security-guides/blink-camera-repair-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/blink-camera-repair-brooklyn
 2026-12-21 | Cat6 Repair Staten Island | https://support677.github.io/nyc-security-guides/cat6-repair-staten-island/ | https://www.abstractenterprisessecuritysystems.com/cat6-repair-staten-island
 2026-12-21 | CCTV Installation Staten Island | https://support677.github.io/nyc-security-guides/cctv-installation-staten-island/ | https://www.abstractenterprisessecuritysystems.com/cctv-installation-staten-island
+2026-12-21 | CCTV Repair Brooklyn | https://support677.github.io/nyc-security-guides/cctv-repair-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/cctv-repair-brooklyn
+2026-12-21 | Co-op Security Camera Installation Bronx | https://support677.github.io/nyc-security-guides/co-op-security-camera-installation-bronx/ | https://www.abstractenterprisessecuritysystems.com/co-op-security-camera-installation-bronx
+2026-12-21 | Co-op Security Systems Manhattan | https://support677.github.io/nyc-security-guides/co-op-security-systems-manhattan/ | https://www.abstractenterprisessecuritysystems.com/co-op-security-systems-manhattan
