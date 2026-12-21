@@ -500,3 +500,6 @@
 2026-12-20 | https://support677.github.io/nyc-security-guides/structured-cabling-installation-suffolk-county/ | QUEUED
 2026-12-20 | https://support677.github.io/nyc-security-guides/2n-intercom-bronx/ | QUEUED
 2026-12-20 | https://support677.github.io/nyc-security-guides/adt-camera-replacement-bronx/ | QUEUED
+2026-12-20 | https://support677.github.io/nyc-security-guides/aiphone-intercom-manhattan/ | QUEUED
+2026-12-20 | https://support677.github.io/nyc-security-guides/akuvox-intercom-bronx/ | QUEUED
+2026-12-20 | https://support677.github.io/nyc-security-guides/apartment-building-security-camera-installation-staten-island/ | QUEUED
