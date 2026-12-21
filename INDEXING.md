@@ -503,3 +503,6 @@
 2026-12-20 | https://support677.github.io/nyc-security-guides/aiphone-intercom-manhattan/ | QUEUED
 2026-12-20 | https://support677.github.io/nyc-security-guides/akuvox-intercom-bronx/ | QUEUED
 2026-12-20 | https://support677.github.io/nyc-security-guides/apartment-building-security-camera-installation-staten-island/ | QUEUED
+2026-12-21 | https://support677.github.io/nyc-security-guides/apartment-building-security-systems-bronx/ | QUEUED
+2026-12-21 | https://support677.github.io/nyc-security-guides/av-sound-installation-staten-island/ | QUEUED
+2026-12-21 | https://support677.github.io/nyc-security-guides/avigilon-intercom-queens/ | QUEUED
