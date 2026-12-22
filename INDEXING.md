@@ -518,3 +518,6 @@
 2026-12-22 | https://support677.github.io/nyc-security-guides/condo-security-systems-manhattan/ | QUEUED
 2026-12-22 | https://support677.github.io/nyc-security-guides/construction-site-security-camera-installation-manhattan/ | QUEUED
 2026-12-22 | https://support677.github.io/nyc-security-guides/dahua-camera-installation-bronx/ | QUEUED
+2026-12-22 | https://support677.github.io/nyc-security-guides/dahua-camera-repair-brooklyn/ | QUEUED
+2026-12-22 | https://support677.github.io/nyc-security-guides/dmss-app-support-repair-bronx/ | QUEUED
+2026-12-22 | https://support677.github.io/nyc-security-guides/doorbird-intercom-queens/ | QUEUED
