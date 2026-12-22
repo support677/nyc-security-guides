@@ -512,3 +512,6 @@
 2026-12-21 | https://support677.github.io/nyc-security-guides/cctv-repair-brooklyn/ | QUEUED
 2026-12-21 | https://support677.github.io/nyc-security-guides/co-op-security-camera-installation-bronx/ | QUEUED
 2026-12-21 | https://support677.github.io/nyc-security-guides/co-op-security-systems-manhattan/ | QUEUED
+2026-12-21 | https://support677.github.io/nyc-security-guides/comelit-intercom-bronx/ | QUEUED
+2026-12-21 | https://support677.github.io/nyc-security-guides/commercial-security-systems-staten-island/ | QUEUED
+2026-12-21 | https://support677.github.io/nyc-security-guides/condo-security-camera-installation-bronx/ | QUEUED
