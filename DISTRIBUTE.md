@@ -520,3 +520,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-12-22 | Dahua Camera Repair Brooklyn | https://support677.github.io/nyc-security-guides/dahua-camera-repair-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-brooklyn
 2026-12-22 | DMSS App Support Repair Bronx | https://support677.github.io/nyc-security-guides/dmss-app-support-repair-bronx/ | https://www.abstractenterprisessecuritysystems.com/dmss-app-support-repair-bronx
 2026-12-22 | DoorBird Intercom Queens | https://support677.github.io/nyc-security-guides/doorbird-intercom-queens/ | https://www.abstractenterprisessecuritysystems.com/doorbird-intercom-queens
+2026-12-22 | DVR NVR Repair Brooklyn | https://support677.github.io/nyc-security-guides/dvr-nvr-repair-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-brooklyn
+2026-12-22 | DVR Upgrade Bronx | https://support677.github.io/nyc-security-guides/dvr-upgrade-bronx/ | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-bronx
+2026-12-22 | Elevator Access Control Installation Bronx | https://support677.github.io/nyc-security-guides/elevator-access-control-installation-bronx/ | https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-bronx

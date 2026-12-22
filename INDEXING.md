@@ -521,3 +521,6 @@
 2026-12-22 | https://support677.github.io/nyc-security-guides/dahua-camera-repair-brooklyn/ | QUEUED
 2026-12-22 | https://support677.github.io/nyc-security-guides/dmss-app-support-repair-bronx/ | QUEUED
 2026-12-22 | https://support677.github.io/nyc-security-guides/doorbird-intercom-queens/ | QUEUED
+2026-12-22 | https://support677.github.io/nyc-security-guides/dvr-nvr-repair-brooklyn/ | QUEUED
+2026-12-22 | https://support677.github.io/nyc-security-guides/dvr-upgrade-bronx/ | QUEUED
+2026-12-22 | https://support677.github.io/nyc-security-guides/elevator-access-control-installation-bronx/ | QUEUED
