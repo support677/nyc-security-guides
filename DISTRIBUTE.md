@@ -529,3 +529,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-12-23 | Arlo Camera Repair NYC | https://support677.github.io/nyc-security-guides/arlo-camera-repair-nyc/ | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-nyc
 2026-12-23 | Hikvision Camera Repair NYC | https://support677.github.io/nyc-security-guides/hikvision-camera-repair-nyc/ | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-nyc
 2026-12-23 | Arlo Camera Repair Long Island | https://support677.github.io/nyc-security-guides/arlo-camera-repair-long-island/ | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-long-island
+2026-12-23 | Arlo Camera Repair Hudson Valley | https://support677.github.io/nyc-security-guides/arlo-camera-repair-hudson-valley/ | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-hudson-valley
+2026-12-23 | Dahua Camera Repair Hudson Valley | https://support677.github.io/nyc-security-guides/dahua-camera-repair-hudson-valley/ | https://www.abstractenterprisessecuritysystems.com/dahua-camera-repair-hudson-valley
+2026-12-23 | Hikvision Camera Repair Long Island | https://support677.github.io/nyc-security-guides/hikvision-camera-repair-long-island/ | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-long-island
