@@ -533,3 +533,6 @@
 2026-12-23 | https://support677.github.io/nyc-security-guides/arlo-camera-repair-hudson-valley/ | QUEUED
 2026-12-23 | https://support677.github.io/nyc-security-guides/dahua-camera-repair-hudson-valley/ | QUEUED
 2026-12-23 | https://support677.github.io/nyc-security-guides/hikvision-camera-repair-long-island/ | QUEUED
+2026-12-23 | https://support677.github.io/nyc-security-guides/hikvision-camera-repair-hudson-valley/ | QUEUED
+2026-12-23 | https://support677.github.io/nyc-security-guides/poe-camera-installation-nyc/ | QUEUED
+2026-12-23 | https://support677.github.io/nyc-security-guides/poe-camera-installation-hudson-valley/ | QUEUED
