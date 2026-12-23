@@ -523,3 +523,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-12-22 | DVR NVR Repair Brooklyn | https://support677.github.io/nyc-security-guides/dvr-nvr-repair-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/dvr-nvr-repair-brooklyn
 2026-12-22 | DVR Upgrade Bronx | https://support677.github.io/nyc-security-guides/dvr-upgrade-bronx/ | https://www.abstractenterprisessecuritysystems.com/dvr-upgrade-bronx
 2026-12-22 | Elevator Access Control Installation Bronx | https://support677.github.io/nyc-security-guides/elevator-access-control-installation-bronx/ | https://www.abstractenterprisessecuritysystems.com/elevator-access-control-installation-bronx
+2026-12-22 | Eufy Camera Repair Brooklyn | https://support677.github.io/nyc-security-guides/eufy-camera-repair-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/eufy-camera-repair-brooklyn
+2026-12-22 | Fiber Optic Installation Bronx | https://support677.github.io/nyc-security-guides/fiber-optic-installation-bronx/ | https://www.abstractenterprisessecuritysystems.com/fiber-optic-installation-bronx
+2026-12-22 | Floodlight Camera Installation Bronx | https://support677.github.io/nyc-security-guides/floodlight-camera-installation-bronx/ | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-bronx

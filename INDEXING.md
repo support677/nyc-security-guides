@@ -524,3 +524,6 @@
 2026-12-22 | https://support677.github.io/nyc-security-guides/dvr-nvr-repair-brooklyn/ | QUEUED
 2026-12-22 | https://support677.github.io/nyc-security-guides/dvr-upgrade-bronx/ | QUEUED
 2026-12-22 | https://support677.github.io/nyc-security-guides/elevator-access-control-installation-bronx/ | QUEUED
+2026-12-22 | https://support677.github.io/nyc-security-guides/eufy-camera-repair-brooklyn/ | QUEUED
+2026-12-22 | https://support677.github.io/nyc-security-guides/fiber-optic-installation-bronx/ | QUEUED
+2026-12-22 | https://support677.github.io/nyc-security-guides/floodlight-camera-installation-bronx/ | QUEUED
