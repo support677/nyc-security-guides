@@ -526,3 +526,6 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-12-22 | Eufy Camera Repair Brooklyn | https://support677.github.io/nyc-security-guides/eufy-camera-repair-brooklyn/ | https://www.abstractenterprisessecuritysystems.com/eufy-camera-repair-brooklyn
 2026-12-22 | Fiber Optic Installation Bronx | https://support677.github.io/nyc-security-guides/fiber-optic-installation-bronx/ | https://www.abstractenterprisessecuritysystems.com/fiber-optic-installation-bronx
 2026-12-22 | Floodlight Camera Installation Bronx | https://support677.github.io/nyc-security-guides/floodlight-camera-installation-bronx/ | https://www.abstractenterprisessecuritysystems.com/floodlight-camera-installation-bronx
+2026-12-23 | Arlo Camera Repair NYC | https://support677.github.io/nyc-security-guides/arlo-camera-repair-nyc/ | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-nyc
+2026-12-23 | Hikvision Camera Repair NYC | https://support677.github.io/nyc-security-guides/hikvision-camera-repair-nyc/ | https://www.abstractenterprisessecuritysystems.com/hikvision-camera-repair-nyc
+2026-12-23 | Arlo Camera Repair Long Island | https://support677.github.io/nyc-security-guides/arlo-camera-repair-long-island/ | https://www.abstractenterprisessecuritysystems.com/arlo-camera-repair-long-island

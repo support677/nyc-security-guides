@@ -527,3 +527,6 @@
 2026-12-22 | https://support677.github.io/nyc-security-guides/eufy-camera-repair-brooklyn/ | QUEUED
 2026-12-22 | https://support677.github.io/nyc-security-guides/fiber-optic-installation-bronx/ | QUEUED
 2026-12-22 | https://support677.github.io/nyc-security-guides/floodlight-camera-installation-bronx/ | QUEUED
+2026-12-23 | https://support677.github.io/nyc-security-guides/arlo-camera-repair-nyc/ | QUEUED
+2026-12-23 | https://support677.github.io/nyc-security-guides/hikvision-camera-repair-nyc/ | QUEUED
+2026-12-23 | https://support677.github.io/nyc-security-guides/arlo-camera-repair-long-island/ | QUEUED
