@@ -1,12 +1,12 @@
 # Search Console "Request indexing" queue — guides site (account support@abstractenterprisessecuritysystems.com)
 # Format: YYYY-MM-DD | url | QUEUED / REQUESTED <date> / INDEXED <date> / FAILED <reason>
 2026-11-07 | https://support677.github.io/nyc-security-guides/ | INDEXED 2026-11-16
-2026-11-07 | https://support677.github.io/nyc-security-guides/security-camera-installation-nyc/ | REQUESTED 2026-11-07 (manual, Anwar)
-2026-11-07 | https://support677.github.io/nyc-security-guides/intercom-installation-nyc/ | REQUESTED 2026-11-07 (manual, Anwar)
-2026-11-07 | https://support677.github.io/nyc-security-guides/intercom-repair-nyc/ | REQUESTED 2026-11-07 (manual, Anwar)
-2026-11-07 | https://support677.github.io/nyc-security-guides/access-control-installation-nyc/ | REQUESTED 2026-11-07 (manual, Anwar)
-2026-11-07 | https://support677.github.io/nyc-security-guides/security-camera-repair-nyc/ | REQUESTED 2026-11-07 (manual, Anwar)
-2026-11-07 | https://support677.github.io/nyc-security-guides/door-buzzer-repair-nyc/ | REQUESTED 2026-11-07 (manual, Anwar)
+2026-11-07 | https://support677.github.io/nyc-security-guides/security-camera-installation-nyc/ | REQUESTED 2026-12-24
+2026-11-07 | https://support677.github.io/nyc-security-guides/intercom-installation-nyc/ | REQUESTED 2026-12-24
+2026-11-07 | https://support677.github.io/nyc-security-guides/intercom-repair-nyc/ | REQUESTED 2026-12-24
+2026-11-07 | https://support677.github.io/nyc-security-guides/access-control-installation-nyc/ | REQUESTED 2026-12-24
+2026-11-07 | https://support677.github.io/nyc-security-guides/security-camera-repair-nyc/ | REQUESTED 2026-12-24
+2026-11-07 | https://support677.github.io/nyc-security-guides/door-buzzer-repair-nyc/ | REQUESTED 2026-12-24
 2026-11-07 | https://support677.github.io/nyc-security-guides/alarm-installation-nyc/ | REQUESTED 2026-11-14
 2026-11-07 | https://support677.github.io/nyc-security-guides/commercial-security-camera-installation-nyc/ | REQUESTED 2026-11-14
 2026-11-07 | https://support677.github.io/nyc-security-guides/apartment-intercom-system-nyc/ | REQUESTED 2026-11-14
@@ -82,11 +82,11 @@
 2026-11-13 | https://support677.github.io/nyc-security-guides/door-buzzer-repair-hudson-valley-ny/ | REQUESTED 2026-12-15
 2026-11-13 | https://support677.github.io/nyc-security-guides/alarm-installation-hudson-valley/ | REQUESTED 2026-12-15
 2026-11-13 | https://support677.github.io/nyc-security-guides/commercial-security-camera-installation-hudson-valley/ | REQUESTED 2026-12-15
-2026-11-13 | https://support677.github.io/nyc-security-guides/doorbell-camera-installation-hudson-valley/ | QUEUED
-2026-11-13 | https://support677.github.io/nyc-security-guides/residential-security-camera-installation-long-island/ | QUEUED
-2026-11-13 | https://support677.github.io/nyc-security-guides/tv-installation-long-island/ | QUEUED
-2026-11-13 | https://support677.github.io/nyc-security-guides/cat6-installation-long-island/ | QUEUED
-2026-11-14 | https://support677.github.io/nyc-security-guides/structured-cabling-installation-long-island/ | QUEUED
+2026-11-13 | https://support677.github.io/nyc-security-guides/doorbell-camera-installation-hudson-valley/ | REQUESTED 2026-12-24
+2026-11-13 | https://support677.github.io/nyc-security-guides/residential-security-camera-installation-long-island/ | REQUESTED 2026-12-24
+2026-11-13 | https://support677.github.io/nyc-security-guides/tv-installation-long-island/ | REQUESTED 2026-12-24
+2026-11-13 | https://support677.github.io/nyc-security-guides/cat6-installation-long-island/ | REQUESTED 2026-12-24
+2026-11-14 | https://support677.github.io/nyc-security-guides/structured-cabling-installation-long-island/ | REQUESTED 2026-12-24
 2026-11-14 | https://support677.github.io/nyc-security-guides/fire-alarm-installation-long-island-ny/ | QUEUED
 2026-11-14 | https://support677.github.io/nyc-security-guides/alarm-com-camera-installation-long-island/ | QUEUED
 2026-11-14 | https://support677.github.io/nyc-security-guides/amcrest-camera-installation-long-island/ | QUEUED
