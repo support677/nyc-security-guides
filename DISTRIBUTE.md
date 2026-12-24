@@ -542,3 +542,4 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-12-24 | Mag Lock Installation Dutchess County | https://support677.github.io/nyc-security-guides/mag-lock-installation-dutchess-county/ | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-dutchess-county
 2026-12-24 | Structured Cabling Installation Rockland County | https://support677.github.io/nyc-security-guides/structured-cabling-installation-rockland-county/ | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-rockland-county
 2026-12-24 | Intercom Repair Orange | https://support677.github.io/nyc-security-guides/intercom-repair-orange/ | https://www.abstractenterprisessecuritysystems.com/intercom-repair-orange
+2026-12-24 | Intercom Repair Rockland | https://support677.github.io/nyc-security-guides/intercom-repair-rockland/ | https://www.abstractenterprisessecuritysystems.com/intercom-repair-rockland
