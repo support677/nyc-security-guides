@@ -539,3 +539,6 @@
 2026-12-23 | https://support677.github.io/nyc-security-guides/mag-lock-installation-staten-island/ | QUEUED
 2026-12-23 | https://support677.github.io/nyc-security-guides/tv-installation-westchester-county/ | QUEUED
 2026-12-23 | https://support677.github.io/nyc-security-guides/cat6-installation-westchester-county/ | QUEUED
+2026-12-24 | https://support677.github.io/nyc-security-guides/poe-camera-installation-long-island/ | QUEUED
+2026-12-24 | https://support677.github.io/nyc-security-guides/mag-lock-installation-dutchess-county/ | QUEUED
+2026-12-24 | https://support677.github.io/nyc-security-guides/structured-cabling-installation-rockland-county/ | QUEUED
