@@ -554,3 +554,4 @@
 2026-12-25 | https://support677.github.io/nyc-security-guides/mag-lock-installation-sullivan-county/ | QUEUED
 2026-12-25 | https://support677.github.io/nyc-security-guides/mag-lock-installation-ulster-county/ | QUEUED
 2026-12-25 | https://support677.github.io/nyc-security-guides/mag-lock-installation-westchester-county/ | QUEUED
+2026-12-25 | https://support677.github.io/nyc-security-guides/structured-cabling-installation-westchester-county/ | QUEUED
