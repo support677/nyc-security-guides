@@ -556,3 +556,4 @@
 2026-12-25 | https://support677.github.io/nyc-security-guides/mag-lock-installation-westchester-county/ | QUEUED
 2026-12-25 | https://support677.github.io/nyc-security-guides/structured-cabling-installation-westchester-county/ | QUEUED
 2026-12-25 | https://support677.github.io/nyc-security-guides/2n-intercom-manhattan/ | QUEUED
+2026-12-26 | https://support677.github.io/nyc-security-guides/2n-intercom-staten-island/ | QUEUED

@@ -321,3 +321,5 @@ Doorbell Camera Installation Suffolk County
 2026-12-25 | structured-cabling-installation-westchester-county | https://www.abstractenterprisessecuritysystems.com/images/fiber-optic-installation/fiber-optic-installation-charleston-rack-switches-patch-panels.webp | AI placeholder — swap for real job photo
 2026-12-25 | 2n-intercom-manhattan | https://www.abstractenterprisessecuritysystems.com/images/2n-intercom/2n-intercom-bronx-cable-bundles-dropping-into-equipment-rack.webp | AI placeholder — swap for real job photo
 2026-12-25 | 2n-intercom-manhattan | https://www.abstractenterprisessecuritysystems.com/images/2n-intercom/2n-intercom-bronx-grey-door-small-ceiling-camera.webp | AI placeholder — swap for real job photo
+2026-12-26 | 2n-intercom-staten-island | https://www.abstractenterprisessecuritysystems.com/images/2n-intercom/2n-intercom-bronx-stone-facade-camera-on-steel-arm.webp | AI placeholder — swap for real job photo
+2026-12-26 | 2n-intercom-staten-island | https://www.abstractenterprisessecuritysystems.com/images/2n-intercom/2n-intercom-brooklyn-blue-and-white-cable-runs-under-ceiling-deck.webp | AI placeholder — swap for real job photo

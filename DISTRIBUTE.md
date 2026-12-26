@@ -555,3 +555,4 @@ date | phrase | guide url | Abstract Enterprises Security Systems page
 2026-12-25 | Mag Lock Installation Westchester County | https://support677.github.io/nyc-security-guides/mag-lock-installation-westchester-county/ | https://www.abstractenterprisessecuritysystems.com/mag-lock-installation-westchester-county
 2026-12-25 | Structured Cabling Installation Westchester County | https://support677.github.io/nyc-security-guides/structured-cabling-installation-westchester-county/ | https://www.abstractenterprisessecuritysystems.com/structured-cabling-installation-westchester-county
 2026-12-25 | 2N Intercom Manhattan | https://support677.github.io/nyc-security-guides/2n-intercom-manhattan/ | https://www.abstractenterprisessecuritysystems.com/2n-intercom-manhattan
+2026-12-26 | 2N Intercom Staten Island | https://support677.github.io/nyc-security-guides/2n-intercom-staten-island/ | https://www.abstractenterprisessecuritysystems.com/2n-intercom-staten-island
