@@ -14,7 +14,7 @@
 2026-11-07 | https://support677.github.io/nyc-security-guides/residential-security-camera-installation-nyc/ | INDEXED 2026-12-25
 2026-11-07 | https://support677.github.io/nyc-security-guides/tv-installation-nyc/ | REQUESTED 2026-11-14
 2026-11-07 | https://support677.github.io/nyc-security-guides/report-2026/ | REQUESTED 2026-11-14
-2026-11-08 | https://support677.github.io/nyc-security-guides/cat6-installation-nyc/ | REQUESTED 2026-11-14
+2026-11-08 | https://support677.github.io/nyc-security-guides/cat6-installation-nyc/ | INDEXED 2026-12-30
 2026-11-08 | https://support677.github.io/nyc-security-guides/structured-cabling-installation-nyc/ | REQUESTED 2026-11-14
 2026-11-08 | https://support677.github.io/nyc-security-guides/fire-alarm-installation-nyc/ | REQUESTED 2026-11-14
 2026-11-08 | https://support677.github.io/nyc-security-guides/alarm-com-camera-installation-nyc/ | REQUESTED 2026-11-14
@@ -98,17 +98,17 @@
 2026-11-14 | https://support677.github.io/nyc-security-guides/structured-cabling-installation-hudson-valley/ | REQUESTED 2026-12-25
 2026-11-14 | https://support677.github.io/nyc-security-guides/fire-alarm-installation-hudson-valley-ny/ | REQUESTED 2026-12-25
 2026-11-14 | https://support677.github.io/nyc-security-guides/alarm-com-camera-installation-hudson-valley/ | REQUESTED 2026-12-25
-2026-11-14 | https://support677.github.io/nyc-security-guides/amcrest-camera-installation-hudson-valley/ | QUEUED
-2026-11-14 | https://support677.github.io/nyc-security-guides/annke-camera-installation-hudson-valley/ | QUEUED
-2026-11-14 | https://support677.github.io/nyc-security-guides/apartment-building-security-camera-installation-hudson-valley/ | QUEUED
-2026-11-15 | https://support677.github.io/nyc-security-guides/arlo-camera-installation-long-island/ | QUEUED
-2026-11-15 | https://support677.github.io/nyc-security-guides/av-sound-installation-long-island/ | QUEUED
-2026-11-15 | https://support677.github.io/nyc-security-guides/avycon-camera-installation-long-island/ | QUEUED
-2026-11-15 | https://support677.github.io/nyc-security-guides/arlo-camera-installation-hudson-valley/ | QUEUED
-2026-11-15 | https://support677.github.io/nyc-security-guides/av-sound-installation-hudson-valley/ | QUEUED
-2026-11-15 | https://support677.github.io/nyc-security-guides/avycon-camera-installation-hudson-valley/ | QUEUED
-2026-11-15 | https://support677.github.io/nyc-security-guides/blink-camera-installation-long-island/ | QUEUED
-2026-11-15 | https://support677.github.io/nyc-security-guides/capture-camera-installation-long-island/ | QUEUED
+2026-11-14 | https://support677.github.io/nyc-security-guides/amcrest-camera-installation-hudson-valley/ | REQUESTED 2026-12-30
+2026-11-14 | https://support677.github.io/nyc-security-guides/annke-camera-installation-hudson-valley/ | REQUESTED 2026-12-30
+2026-11-14 | https://support677.github.io/nyc-security-guides/apartment-building-security-camera-installation-hudson-valley/ | REQUESTED 2026-12-30
+2026-11-15 | https://support677.github.io/nyc-security-guides/arlo-camera-installation-long-island/ | REQUESTED 2026-12-30
+2026-11-15 | https://support677.github.io/nyc-security-guides/av-sound-installation-long-island/ | REQUESTED 2026-12-30
+2026-11-15 | https://support677.github.io/nyc-security-guides/avycon-camera-installation-long-island/ | REQUESTED 2026-12-30
+2026-11-15 | https://support677.github.io/nyc-security-guides/arlo-camera-installation-hudson-valley/ | REQUESTED 2026-12-30
+2026-11-15 | https://support677.github.io/nyc-security-guides/av-sound-installation-hudson-valley/ | REQUESTED 2026-12-30
+2026-11-15 | https://support677.github.io/nyc-security-guides/avycon-camera-installation-hudson-valley/ | REQUESTED 2026-12-30
+2026-11-15 | https://support677.github.io/nyc-security-guides/blink-camera-installation-long-island/ | REQUESTED 2026-12-30
+2026-11-15 | https://support677.github.io/nyc-security-guides/capture-camera-installation-long-island/ | REQUESTED 2026-12-30
 2026-11-15 | https://support677.github.io/nyc-security-guides/cat6-repair-long-island/ | QUEUED
 2026-11-15 | https://support677.github.io/nyc-security-guides/blink-camera-installation-hudson-valley/ | QUEUED
 2026-11-15 | https://support677.github.io/nyc-security-guides/capture-camera-installation-hudson-valley/ | QUEUED
